@@ -1,5 +1,7 @@
 # AMRL-Fast
 
+**AMRL-Fast: Stability-Guarded Operator Substitution for Efficient Dual-Loop Meta-Reinforcement Learning**
+
 Reference implementation for **AMRL-Fast**: a profiling-guided, stability-guarded
 operator-substitution framework that reduces the outer-loop overhead of dual-loop
 adaptive systems (instantiated on Adaptive Meta-Reinforcement Learning) without
@@ -50,7 +52,7 @@ For an exact legacy `-v2` attempt, additionally install:
 pip install -r requirements-legacy-mujoco-v2.txt
 ```
 
-## Reproducing the results
+## Running experiments
 
 Run the paired one-seed preflight first. It writes raw delayed-MI pairs, reward
 curves, component timings, fidelity and forced-fallback checks to
@@ -91,7 +93,7 @@ This release provides the AMRL-Fast framework implementation and experimental ex
 
 ## Execution backend
 
-`AMRL-Fast-Rebuilt-Kernel` is the reportable execution candidate family. It
+`AMRL-Fast-Rebuilt-Kernel` is the reconstructed execution candidate family. It
 targets the controller's real combined four-gate LSTM tensors
 (`[B,5] @ [1024,5]^T` and `[B,256] @ [1024,256]^T`) through PyTorch's native
 ATen LSTM-cell forward/backward implementation, and also screens an `addmm`
@@ -113,7 +115,7 @@ The rebuilt backend is admitted before every Fast seed only when output
 correlation $\ge$ 0.999, gradient correlation $\ge$ 0.99, relative L2 error
 $\le$ 5e-3, max absolute error $\le$ 1e-1, all values are finite, and the
 measured forward+backward speedup is at least 1.02x. A rejected backend stops
-the reportable Fast run.
+the Fast run when optimized execution is required.
 
 ## Tests
 
@@ -129,8 +131,6 @@ most effective when computationally dominant outer-loop operators are repeatedly
 invoked with stable tensor shapes; workloads dominated by dynamic dimensions,
 irregular operators, or extreme numerical sensitivity are less directly
 applicable.
-
-See [the experimental protocol](docs/experimental_protocol.md) for implementation details.
 
 ## AlphaTensor-derived candidates
 
