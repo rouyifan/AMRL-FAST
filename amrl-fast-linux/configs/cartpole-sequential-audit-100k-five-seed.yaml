@@ -1,0 +1,23 @@
+environment:
+  env_name: CartPole-v1
+  allow_version_fallback: false
+training:
+  total_timesteps: 100000
+  adaptation_interval: 10000
+  controller_start_after_steps: 0
+  warmup_steps: 10000
+  transition_steps: 10000
+  checkpoint_interval: 10000
+  controller_hidden_size: 256
+  controller_batched_replay: false
+  enable_rollout_backend: false
+  enable_foreach_adam: false
+  enable_fused_adam: false
+evaluation:
+  episodes: 20
+seeds: [0, 1, 2, 3, 4]
+device: cuda
+development_only: true
+fast_backend:
+  name: AMRL-Fast-Rebuilt-Kernel
+  require_optimized_backend: true

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the AMRL-Fast paper."
+type: software
+title: "AMRL-Fast: Stability-Guarded Operator Substitution for Efficient Dual-Loop Adaptive Engineering Systems"
+authors:
+  - family-names: Zhang
+    given-names: Yuhong
+  - name: Halder Albert David
+  - family-names: Fan
+    given-names: Rouyi
+  - family-names: Umer
+    given-names: Nauman
+  - family-names: Zhu
+    given-names: Chunhua
+  - name: Amanoth Haider Mehedhy
+  - name: Md Mosharof Hossain
+repository-code: "https://github.com/rouyifan/AMRL-FAST"
