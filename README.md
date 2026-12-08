@@ -3,17 +3,21 @@
 **AMRL-Fast: Stability-Guarded Operator Substitution for Efficient Dual-Loop Meta-Reinforcement Learning**
 
 Reference implementation for **AMRL-Fast**: a profiling-guided, stability-guarded
-operator-substitution framework that reduces the outer-loop overhead of dual-loop
-adaptive systems (instantiated on Adaptive Meta-Reinforcement Learning) without
-changing the learning objective or the meta-controller logic.
+operator-substitution framework that reduces supervisory computation costs in
+dual-loop meta-reinforcement learning (instantiated on a PPO--LSTM Adaptive
+Meta-Reinforcement Learning architecture) without changing the learning objective
+or the meta-controller logic.
 
 AMRL-Fast combines hierarchical profiling, ROI-informed candidate prioritization,
 output- and gradient-level fidelity screening, staged activation, and runtime
-fallback. On a single-GPU budget it reduces meta-learning overhead from 35.1% to
-8.1% and yields a 20.0% end-to-end wall-clock speedup, while adaptation-channel
-diagnostics show no statistically significant difference under the reported test
-($I(U;\Delta R)$ = 0.834 vs. 0.836 bits, $p = 0.68$, five-seed protocol) and
-measured adaptation information throughput improves by 24%.
+fallback. With an existing calibrated substitution map (excluding one-time
+offline calibration), the full-run comparison reports a 20.0% wall-clock
+reduction and reduces runtime overhead relative to the static Optuna baseline
+from 35.1% to 8.1%. Across four primary tasks, discrete mutual information
+$I(U;\Delta R)$ remains comparable as a small-sample adaptation diagnostic
+(0.834 vs. 0.836 bits), derived adaptation information throughput increases by
+approximately 24% primarily through shorter execution time, and five-seed paired
+comparisons show no statistically detectable degradation in final return.
 
 ## Repository layout
 
