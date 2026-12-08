@@ -1,0 +1,580 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "label": "reconstructed forced",
+  "factor": "AT-C01",
+  "resolved_environment": "CartPole-v1",
+  "config": {
+    "environment": "CartPole-v1",
+    "seeds": [
+      0
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "admission": {
+    "checks": [
+      {
+        "seed": 1201,
+        "output": {
+          "relative_l2": 2.086449626403919e-07,
+          "max_abs": 1.33514404296875e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 0.9999998807907104,
+          "finite": true
+        }
+      },
+      {
+        "seed": 1202,
+        "output": {
+          "relative_l2": 2.1866092936306813e-07,
+          "max_abs": 1.430511474609375e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 0.9999998807907104,
+          "finite": true
+        }
+      },
+      {
+        "seed": 1203,
+        "output": {
+          "relative_l2": 1.9130324346861016e-07,
+          "max_abs": 1.1444091796875e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 1.0,
+          "finite": true
+        }
+      }
+    ],
+    "fidelity_pass": true,
+    "baseline_fwd_bwd": {
+      "median_us": 192.56000518798828,
+      "raw_us": [
+        199.77279901504517,
+        181.24799728393555,
+        192.56000518798828,
+        176.0032057762146,
+        215.04321098327637
+      ]
+    },
+    "candidate_fwd_bwd": {
+      "median_us": 386.0383987426758,
+      "raw_us": [
+        386.1248016357422,
+        393.3919906616211,
+        385.38880348205566,
+        380.7424068450928,
+        386.0383987426758
+      ]
+    },
+    "speedup": 0.4988104960935358,
+    "minimum_speedup": 1.02,
+    "admitted": true,
+    "limitations": "synthetic one-shape screen; analytic standard-matmul backward; not original Guard",
+    "admitted_fidelity_and_speed": false,
+    "policy": "fidelity-only"
+  },
+  "calibration_seconds": 2.9456249326467514,
+  "training_and_evaluation_seconds": 261.9452801644802,
+  "lifecycle_seconds_including_calibration": 264.903047978878,
+  "gate_path": {
+    "total_calls": 42,
+    "candidate_calls": 42,
+    "standard_calls": 0,
+    "guarded_fallback_calls": 0,
+    "violations": 0,
+    "nonfinite": 0,
+    "max_abs_error": 2.60770320892334e-08,
+    "max_relative_l2_error": 2.1071015510187863e-07,
+    "mode": "forced",
+    "admitted": true,
+    "active_at_end": true,
+    "guard_active_at_end": null,
+    "relative_limit": 0.005,
+    "absolute_limit": 0.1,
+    "violation_rate_among_candidate_calls": 0.0
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 0,
+    "wall_clock_time": 261.9452801644802,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 261.5347469896078,
+    "total_lifecycle_wall_clock_time": 261.9452801644802,
+    "final_return": 422.8,
+    "final_return_std": 120.68951901470153,
+    "discrete_mi_bits": 1.0566416671474375,
+    "timing": {
+      "base_agent_training_time": 204.33017514646053,
+      "meta_learner_forward_time": 0.033253416419029236,
+      "meta_learner_backward_time": 0.10769385099411011,
+      "hyperparameter_update_time": 0.002436921000480652,
+      "evaluation_time": 57.05527965724468,
+      "logging_time": 7.960200309753418e-05
+    },
+    "stability": {
+      "fallback_count": 1,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 362.1,
+          "std_return": 174.61354472090648,
+          "episode_returns": [
+            126.0,
+            301.0,
+            473.0,
+            266.0,
+            680.0,
+            144.0,
+            239.0,
+            209.0,
+            115.0,
+            390.0,
+            565.0,
+            568.0,
+            531.0,
+            617.0,
+            534.0,
+            298.0,
+            117.0,
+            282.0,
+            410.0,
+            377.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 380.0,
+          "std_return": 172.79236094225925,
+          "episode_returns": [
+            194.0,
+            796.0,
+            390.0,
+            236.0,
+            183.0,
+            280.0,
+            220.0,
+            281.0,
+            467.0,
+            242.0,
+            309.0,
+            378.0,
+            404.0,
+            713.0,
+            323.0,
+            348.0,
+            584.0,
+            425.0,
+            627.0,
+            200.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 405.05,
+          "std_return": 221.06616091116254,
+          "episode_returns": [
+            289.0,
+            260.0,
+            782.0,
+            223.0,
+            520.0,
+            210.0,
+            238.0,
+            191.0,
+            584.0,
+            344.0,
+            219.0,
+            434.0,
+            222.0,
+            308.0,
+            267.0,
+            233.0,
+            702.0,
+            501.0,
+            1000.0,
+            574.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 350.9,
+          "std_return": 104.08597407912366,
+          "episode_returns": [
+            238.0,
+            391.0,
+            365.0,
+            248.0,
+            250.0,
+            320.0,
+            595.0,
+            513.0,
+            249.0,
+            374.0,
+            450.0,
+            235.0,
+            309.0,
+            438.0,
+            357.0,
+            355.0,
+            418.0,
+            204.0,
+            243.0,
+            466.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 422.65,
+          "std_return": 186.27862867221242,
+          "episode_returns": [
+            346.0,
+            432.0,
+            285.0,
+            441.0,
+            391.0,
+            459.0,
+            704.0,
+            315.0,
+            380.0,
+            267.0,
+            877.0,
+            273.0,
+            364.0,
+            219.0,
+            354.0,
+            849.0,
+            242.0,
+            484.0,
+            227.0,
+            544.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 329.9,
+          "std_return": 101.72605369324026,
+          "episode_returns": [
+            247.0,
+            301.0,
+            229.0,
+            249.0,
+            394.0,
+            244.0,
+            280.0,
+            240.0,
+            250.0,
+            342.0,
+            232.0,
+            274.0,
+            496.0,
+            297.0,
+            461.0,
+            609.0,
+            434.0,
+            392.0,
+            280.0,
+            347.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 465.55,
+          "std_return": 174.59967783475432,
+          "episode_returns": [
+            409.0,
+            445.0,
+            679.0,
+            691.0,
+            332.0,
+            501.0,
+            238.0,
+            417.0,
+            266.0,
+            517.0,
+            609.0,
+            290.0,
+            348.0,
+            214.0,
+            891.0,
+            248.0,
+            563.0,
+            609.0,
+            503.0,
+            541.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 361.1,
+          "std_return": 131.5659150388124,
+          "episode_returns": [
+            321.0,
+            324.0,
+            429.0,
+            516.0,
+            222.0,
+            352.0,
+            363.0,
+            520.0,
+            236.0,
+            381.0,
+            273.0,
+            311.0,
+            744.0,
+            225.0,
+            311.0,
+            376.0,
+            558.0,
+            268.0,
+            276.0,
+            216.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 364.05,
+          "std_return": 156.997603484894,
+          "episode_returns": [
+            250.0,
+            437.0,
+            258.0,
+            282.0,
+            308.0,
+            311.0,
+            281.0,
+            326.0,
+            948.0,
+            263.0,
+            305.0,
+            387.0,
+            354.0,
+            600.0,
+            248.0,
+            435.0,
+            282.0,
+            361.0,
+            286.0,
+            359.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 422.8,
+          "std_return": 120.68951901470153,
+          "episode_returns": [
+            410.0,
+            632.0,
+            428.0,
+            289.0,
+            319.0,
+            319.0,
+            689.0,
+            611.0,
+            406.0,
+            457.0,
+            594.0,
+            285.0,
+            308.0,
+            373.0,
+            320.0,
+            498.0,
+            344.0,
+            472.0,
+            374.0,
+            328.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        19.2,
+        32.6,
+        99.4,
+        170.3,
+        248.9,
+        251.9,
+        263.8,
+        334.2,
+        253.5,
+        276.0
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            -0.01619216427206993,
+            0.0017054644413292408,
+            -0.003247597021982074
+          ],
+          [
+            -0.01647956855595112,
+            0.0016458018217235804,
+            -0.003201096085831523
+          ],
+          [
+            -0.01723356544971466,
+            0.0017004122491925955,
+            -0.0031209175940603018
+          ],
+          [
+            -0.017333487048745155,
+            0.0017154657980427146,
+            -0.0030739977955818176
+          ],
+          [
+            -0.015865987166762352,
+            0.0016612729523330927,
+            -0.003357941983267665
+          ],
+          [
+            -0.014775767922401428,
+            0.0016785332700237632,
+            -0.0029224224854260683
+          ],
+          [
+            -0.014561761170625687,
+            0.0016891262494027615,
+            -0.0026558744721114635
+          ],
+          [
+            -0.014480159617960453,
+            0.0016937942709773779,
+            -0.0024985510390251875
+          ],
+          [
+            -0.018785744905471802,
+            0.0014473978662863374,
+            -0.0031279046088457108
+          ]
+        ],
+        "reward_deltas": [
+          13.400000000000002,
+          66.80000000000001,
+          70.9,
+          78.6,
+          3.0,
+          11.900000000000006,
+          70.39999999999998,
+          -80.69999999999999,
+          22.5
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.0566416671474375,
+        "knn_mi_k": 5,
+        "knn_mi_bits": -0.20000000000000062,
+        "spearman_rho": 0.6,
+        "information_throughput_mbits_per_s": 4.0401578731311885
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 139.76557691395283,
+        "ppo_update_time": 64.52063517272472,
+        "policy_parameter_norm_before_training": 11.661903381347656,
+        "policy_parameter_norm_after_training": 13.500972747802734,
+        "value_parameter_norm_before_training": 11.661903381347656,
+        "value_parameter_norm_after_training": 20.337018966674805
+      }
+    }
+  },
+  "notes": [
+    "Not the historical AT-v1/v2 or Guard; only hidden-to-hidden product is replaced.",
+    "All candidate calls execute a reference monitor; monitoring time is included.",
+    "Admission policy is explicitly recorded; fidelity-only admits slower candidates and cannot claim speed admission.",
+    "Forced ignores admission and never silently falls back.",
+    "Guarded failed-admission runs perform no candidate runtime monitoring.",
+    "Standard analytic backward; no factorized gradient implementation."
+  ]
+}

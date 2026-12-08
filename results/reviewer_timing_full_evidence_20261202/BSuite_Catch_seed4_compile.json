@@ -1,0 +1,707 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "config": {
+    "environment": "BSuite Catch",
+    "seeds": [
+      4
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "resolved_environment": "bsuite/catch",
+  "setup": {
+    "mode": "compile",
+    "compile_first_call_seconds_inclusive": 13.963773891329765,
+    "compile_first_call_count": 20,
+    "capture_seconds": 0.0,
+    "compiled_paths": [
+      "ppo.actor_mlp",
+      "ppo.critic_mlp",
+      "ppo.action_head",
+      "ppo.value_head",
+      "controller.trunk",
+      "controller.action_head",
+      "controller.value_head",
+      "controller.manual_lstm_cell"
+    ],
+    "captured_paths": [],
+    "initialization_including_capture_seconds": 0.8405643552541733,
+    "first_calls": [
+      {
+        "path": "ppo.actor_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 3.483131244778633
+      },
+      {
+        "path": "ppo.critic_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.10876382887363434
+      },
+      {
+        "path": "ppo.value_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.06507056951522827
+      },
+      {
+        "path": "ppo.action_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.06519767642021179
+      },
+      {
+        "path": "ppo.actor_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 2.1373627185821533
+      },
+      {
+        "path": "ppo.critic_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.17444312572479248
+      },
+      {
+        "path": "ppo.action_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.0887707769870758
+      },
+      {
+        "path": "ppo.value_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.08928900957107544
+      },
+      {
+        "path": "ppo.actor_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 1.2770603448152542
+      },
+      {
+        "path": "ppo.critic_mlp",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.17392489314079285
+      },
+      {
+        "path": "ppo.action_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.09091910719871521
+      },
+      {
+        "path": "ppo.value_head",
+        "phase": "ppo_train",
+        "inclusive_seconds": 0.09236621856689453
+      },
+      {
+        "path": "controller.manual_lstm_cell",
+        "phase": "other",
+        "inclusive_seconds": 2.182524025440216
+      },
+      {
+        "path": "controller.trunk",
+        "phase": "other",
+        "inclusive_seconds": 0.9071298092603683
+      },
+      {
+        "path": "controller.action_head",
+        "phase": "other",
+        "inclusive_seconds": 0.06024564802646637
+      },
+      {
+        "path": "controller.value_head",
+        "phase": "other",
+        "inclusive_seconds": 0.05719134211540222
+      },
+      {
+        "path": "controller.manual_lstm_cell",
+        "phase": "other",
+        "inclusive_seconds": 2.00144961476326
+      },
+      {
+        "path": "controller.trunk",
+        "phase": "other",
+        "inclusive_seconds": 0.7445759326219559
+      },
+      {
+        "path": "controller.action_head",
+        "phase": "other",
+        "inclusive_seconds": 0.08422969281673431
+      },
+      {
+        "path": "controller.value_head",
+        "phase": "other",
+        "inclusive_seconds": 0.08039681613445282
+      }
+    ],
+    "ppo_training_chunks": [
+      {
+        "seconds": 39.634566962718964,
+        "first_signature_calls": 12
+      },
+      {
+        "seconds": 24.904513001441956,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.791929692029953,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 25.20343618094921,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.619449958205223,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.96515953540802,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 25.058749079704285,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.64619889855385,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.99115025997162,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 24.91097889840603,
+        "first_signature_calls": 0
+      }
+    ],
+    "evaluations": [
+      {
+        "seconds": 0.16261450946331024,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16047988831996918,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16132497787475586,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.1593780815601349,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16663207113742828,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.15987728536128998,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16295814514160156,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16168703138828278,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16077713668346405,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.16437451541423798,
+        "first_signature_calls": 0
+      }
+    ],
+    "inductor_cache_dir": "/root/autodl-tmp/reviewer_timing_full_20261202/cache/BSuite_Catch_seed4_compile_inductor",
+    "triton_cache_dir": "/root/autodl-tmp/reviewer_timing_full_20261202/cache/BSuite_Catch_seed4_compile_triton",
+    "train_and_controller_excluding_evaluation_seconds": 273.89055478572845,
+    "measurement_notes": [
+      "Initialization includes graph capture; do not add these nested timings.",
+      "First-signature latency includes execution and cache lookup; it is not pure compilation cost.",
+      "Evaluation is nested in training_evaluation_wall_clock_time; the remainder includes orchestration.",
+      "PPO chunks with no first signature call are not proof that the entire training run is steady state.",
+      "CUDA synchronization and audit instrumentation alter runtime; compare only runs with matching instrumentation."
+    ]
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 4,
+    "wall_clock_time": 276.6740719527006,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 275.51140101253986,
+    "total_lifecycle_wall_clock_time": 276.6740719527006,
+    "final_return": 1.0,
+    "final_return_std": 0.0,
+    "discrete_mi_bits": 1.1405180562767117,
+    "timing": {
+      "base_agent_training_time": 263.72689487040043,
+      "meta_learner_forward_time": 3.232891872525215,
+      "meta_learner_backward_time": 6.9220040589571,
+      "hyperparameter_update_time": 0.002463996410369873,
+      "evaluation_time": 1.620846226811409,
+      "logging_time": 6.318092346191406e-05
+    },
+    "stability": {
+      "fallback_count": 0,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": -0.4,
+          "std_return": 0.9165151389911679,
+          "episode_returns": [
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 0.6,
+          "std_return": 0.8000000000000002,
+          "episode_returns": [
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 0.9,
+          "std_return": 0.4358898943540673,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        -0.8,
+        -0.6,
+        -0.2,
+        0.0,
+        0.0,
+        0.4,
+        0.8,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            -7.309969805646688e-05,
+            -0.000665179337374866,
+            -0.00424684165045619
+          ],
+          [
+            0.0009010233916342258,
+            -0.0006678581121377647,
+            -0.0042990148067474365
+          ],
+          [
+            0.0011568930931389332,
+            -0.0006501244497485459,
+            -0.004248259589076042
+          ],
+          [
+            0.00231040152721107,
+            -0.0005810574511997402,
+            -0.004081742372363806
+          ],
+          [
+            -0.021497394889593124,
+            -0.00020889438746962696,
+            -0.0024407776072621346
+          ],
+          [
+            -0.027957968413829803,
+            -9.585373481968418e-05,
+            -0.002005289774388075
+          ],
+          [
+            -0.023732680827379227,
+            -8.886211435310543e-05,
+            -0.002022660570219159
+          ],
+          [
+            -0.01342047844082117,
+            -0.00021471770014613867,
+            -0.002806249540299177
+          ],
+          [
+            -0.01449603121727705,
+            -1.1736823580577038e-05,
+            -0.0022079425398260355
+          ]
+        ],
+        "reward_deltas": [
+          0.20000000000000007,
+          0.39999999999999997,
+          0.2,
+          0.0,
+          0.4,
+          0.4,
+          0.19999999999999996,
+          0.0,
+          0.0
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.1405180562767117,
+        "knn_mi_k": 5,
+        "knn_mi_bits": 0.02777777777777768,
+        "spearman_rho": 0.13620104492139978,
+        "information_throughput_mbits_per_s": 4.1396401458711365
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 168.36492571234703,
+        "ppo_update_time": 95.31543308496475,
+        "policy_parameter_norm_before_training": 15.099668502807617,
+        "policy_parameter_norm_after_training": 19.700437545776367,
+        "value_parameter_norm_before_training": 15.099668502807617,
+        "value_parameter_norm_after_training": 16.686796188354492
+      }
+    }
+  },
+  "dynamo_counters": {
+    "frames": {
+      "total": 20,
+      "ok": 20
+    },
+    "inline_call": {},
+    "stats": {
+      "calls_captured": 78,
+      "unique_graphs": 20
+    },
+    "inductor": {
+      "pattern_matcher_count": 32,
+      "pattern_matcher_nodes": 36
+    },
+    "aot_autograd": {
+      "total": 20,
+      "ok": 20
+    }
+  }
+}

@@ -1,0 +1,1251 @@
+﻿batch,environment,method,seed,step,evaluation_mean_return,episode_return_sd
+latest,CartPole-v1,baseline,0,10000,362.1,174.61354472090648
+latest,CartPole-v1,baseline,0,20000,380.0,172.79236094225925
+latest,CartPole-v1,baseline,0,30000,405.05,221.06616091116254
+latest,CartPole-v1,baseline,0,40000,350.9,104.08597407912366
+latest,CartPole-v1,baseline,0,50000,422.65,186.27862867221242
+latest,CartPole-v1,baseline,0,60000,329.9,101.72605369324026
+latest,CartPole-v1,baseline,0,70000,465.55,174.59967783475432
+latest,CartPole-v1,baseline,0,80000,361.1,131.5659150388124
+latest,CartPole-v1,baseline,0,90000,364.05,156.997603484894
+latest,CartPole-v1,baseline,0,100000,422.8,120.68951901470153
+latest,CartPole-v1,baseline,1,10000,389.15,188.25787500128646
+latest,CartPole-v1,baseline,1,20000,361.2,133.57642007480214
+latest,CartPole-v1,baseline,1,30000,443.25,145.90849015735856
+latest,CartPole-v1,baseline,1,40000,539.7,227.95922881076783
+latest,CartPole-v1,baseline,1,50000,494.65,195.95312577246634
+latest,CartPole-v1,baseline,1,60000,750.4,236.0634236810099
+latest,CartPole-v1,baseline,1,70000,569.15,220.26490301452932
+latest,CartPole-v1,baseline,1,80000,684.75,254.01454190656094
+latest,CartPole-v1,baseline,1,90000,602.0,165.8891195949873
+latest,CartPole-v1,baseline,1,100000,840.25,229.76789919394744
+latest,CartPole-v1,baseline,2,10000,396.25,208.23421308709095
+latest,CartPole-v1,baseline,2,20000,371.05,130.2622259137314
+latest,CartPole-v1,baseline,2,30000,467.45,225.55785843104644
+latest,CartPole-v1,baseline,2,40000,512.75,216.12863646449074
+latest,CartPole-v1,baseline,2,50000,608.1,223.8336212457816
+latest,CartPole-v1,baseline,2,60000,642.3,238.77627604098362
+latest,CartPole-v1,baseline,2,70000,632.6,254.7654607673497
+latest,CartPole-v1,baseline,2,80000,629.85,215.1321163843279
+latest,CartPole-v1,baseline,2,90000,738.1,217.1623586167732
+latest,CartPole-v1,baseline,2,100000,673.6,243.6453159820644
+latest,CartPole-v1,baseline,3,10000,143.55,80.41173732733301
+latest,CartPole-v1,baseline,3,20000,339.35,185.84678501389257
+latest,CartPole-v1,baseline,3,30000,348.65,162.89391486485923
+latest,CartPole-v1,baseline,3,40000,529.25,229.6703888184108
+latest,CartPole-v1,baseline,3,50000,726.6,228.8832453457439
+latest,CartPole-v1,baseline,3,60000,777.1,218.96960976354688
+latest,CartPole-v1,baseline,3,70000,939.2,124.46389034575452
+latest,CartPole-v1,baseline,3,80000,1000.0,0.0
+latest,CartPole-v1,baseline,3,90000,1000.0,0.0
+latest,CartPole-v1,baseline,3,100000,1000.0,0.0
+latest,CartPole-v1,baseline,4,10000,484.15,231.7490614867728
+latest,CartPole-v1,baseline,4,20000,399.05,218.43339373822857
+latest,CartPole-v1,baseline,4,30000,443.55,143.37798819902585
+latest,CartPole-v1,baseline,4,40000,410.65,197.32188804083546
+latest,CartPole-v1,baseline,4,50000,502.0,217.50379307037383
+latest,CartPole-v1,baseline,4,60000,526.25,220.56266116457698
+latest,CartPole-v1,baseline,4,70000,519.4,214.6875403930093
+latest,CartPole-v1,baseline,4,80000,623.85,224.36984534468976
+latest,CartPole-v1,baseline,4,90000,700.9,213.45231317556622
+latest,CartPole-v1,baseline,4,100000,555.75,141.47892952662596
+latest,CartPole-v1,compile,0,10000,362.1,174.61354472090648
+latest,CartPole-v1,compile,0,20000,380.0,172.79236094225925
+latest,CartPole-v1,compile,0,30000,405.05,221.06616091116254
+latest,CartPole-v1,compile,0,40000,351.8,104.05796461588129
+latest,CartPole-v1,compile,0,50000,417.95,184.4289768447464
+latest,CartPole-v1,compile,0,60000,349.85,127.22707062571236
+latest,CartPole-v1,compile,0,70000,492.25,166.36702648061004
+latest,CartPole-v1,compile,0,80000,464.65,205.47780293744626
+latest,CartPole-v1,compile,0,90000,490.5,146.5556208406897
+latest,CartPole-v1,compile,0,100000,526.45,175.43188849237185
+latest,CartPole-v1,compile,1,10000,389.15,188.25787500128646
+latest,CartPole-v1,compile,1,20000,361.2,133.57642007480214
+latest,CartPole-v1,compile,1,30000,443.25,145.90849015735856
+latest,CartPole-v1,compile,1,40000,532.75,221.63931848839457
+latest,CartPole-v1,compile,1,50000,431.1,201.9984900933668
+latest,CartPole-v1,compile,1,60000,594.25,202.44749319267947
+latest,CartPole-v1,compile,1,70000,461.0,148.9244775045392
+latest,CartPole-v1,compile,1,80000,687.75,261.9190476082257
+latest,CartPole-v1,compile,1,90000,729.5,170.8863657522156
+latest,CartPole-v1,compile,1,100000,687.05,228.80941304937613
+latest,CartPole-v1,compile,2,10000,396.25,208.23421308709095
+latest,CartPole-v1,compile,2,20000,371.05,130.2622259137314
+latest,CartPole-v1,compile,2,30000,467.45,225.55785843104644
+latest,CartPole-v1,compile,2,40000,512.0,213.7381575666825
+latest,CartPole-v1,compile,2,50000,580.6,193.26158438758594
+latest,CartPole-v1,compile,2,60000,637.45,245.94114641515355
+latest,CartPole-v1,compile,2,70000,635.1,213.63120090473677
+latest,CartPole-v1,compile,2,80000,613.55,196.69862099160736
+latest,CartPole-v1,compile,2,90000,607.0,199.2927494917966
+latest,CartPole-v1,compile,2,100000,688.25,232.17533783759202
+latest,CartPole-v1,compile,3,10000,143.55,80.41173732733301
+latest,CartPole-v1,compile,3,20000,339.35,185.84678501389257
+latest,CartPole-v1,compile,3,30000,348.65,162.89391486485923
+latest,CartPole-v1,compile,3,40000,529.5,229.1101263584829
+latest,CartPole-v1,compile,3,50000,724.9,232.05751442261032
+latest,CartPole-v1,compile,3,60000,761.65,209.43478101786246
+latest,CartPole-v1,compile,3,70000,950.75,99.49767585225295
+latest,CartPole-v1,compile,3,80000,1000.0,0.0
+latest,CartPole-v1,compile,3,90000,974.75,78.44799232612648
+latest,CartPole-v1,compile,3,100000,935.0,134.44589990029448
+latest,CartPole-v1,compile,4,10000,484.15,231.7490614867728
+latest,CartPole-v1,compile,4,20000,399.05,218.43339373822857
+latest,CartPole-v1,compile,4,30000,443.55,143.37798819902585
+latest,CartPole-v1,compile,4,40000,410.1,196.0489479696333
+latest,CartPole-v1,compile,4,50000,461.1,199.20715348601317
+latest,CartPole-v1,compile,4,60000,482.15,157.3852836195303
+latest,CartPole-v1,compile,4,70000,494.75,199.11927957884942
+latest,CartPole-v1,compile,4,80000,495.55,187.33512083963325
+latest,CartPole-v1,compile,4,90000,586.25,237.18091723408102
+latest,CartPole-v1,compile,4,100000,465.1,149.4211832371836
+latest,CartPole-v1,cuda-graph,0,10000,362.1,174.61354472090648
+latest,CartPole-v1,cuda-graph,0,20000,380.0,172.79236094225925
+latest,CartPole-v1,cuda-graph,0,30000,405.05,221.06616091116254
+latest,CartPole-v1,cuda-graph,0,40000,350.9,104.08597407912366
+latest,CartPole-v1,cuda-graph,0,50000,422.65,186.27862867221242
+latest,CartPole-v1,cuda-graph,0,60000,329.9,101.72605369324026
+latest,CartPole-v1,cuda-graph,0,70000,465.55,174.59967783475432
+latest,CartPole-v1,cuda-graph,0,80000,361.1,131.5659150388124
+latest,CartPole-v1,cuda-graph,0,90000,364.05,156.997603484894
+latest,CartPole-v1,cuda-graph,0,100000,422.8,120.68951901470153
+latest,CartPole-v1,cuda-graph,1,10000,389.15,188.25787500128646
+latest,CartPole-v1,cuda-graph,1,20000,361.2,133.57642007480214
+latest,CartPole-v1,cuda-graph,1,30000,443.25,145.90849015735856
+latest,CartPole-v1,cuda-graph,1,40000,539.7,227.95922881076783
+latest,CartPole-v1,cuda-graph,1,50000,494.65,195.95312577246634
+latest,CartPole-v1,cuda-graph,1,60000,750.4,236.0634236810099
+latest,CartPole-v1,cuda-graph,1,70000,569.15,220.26490301452932
+latest,CartPole-v1,cuda-graph,1,80000,684.75,254.01454190656094
+latest,CartPole-v1,cuda-graph,1,90000,602.0,165.8891195949873
+latest,CartPole-v1,cuda-graph,1,100000,840.25,229.76789919394744
+latest,CartPole-v1,cuda-graph,2,10000,396.25,208.23421308709095
+latest,CartPole-v1,cuda-graph,2,20000,371.05,130.2622259137314
+latest,CartPole-v1,cuda-graph,2,30000,467.45,225.55785843104644
+latest,CartPole-v1,cuda-graph,2,40000,512.75,216.12863646449074
+latest,CartPole-v1,cuda-graph,2,50000,608.1,223.8336212457816
+latest,CartPole-v1,cuda-graph,2,60000,642.3,238.77627604098362
+latest,CartPole-v1,cuda-graph,2,70000,632.6,254.7654607673497
+latest,CartPole-v1,cuda-graph,2,80000,629.85,215.1321163843279
+latest,CartPole-v1,cuda-graph,2,90000,738.1,217.1623586167732
+latest,CartPole-v1,cuda-graph,2,100000,673.6,243.6453159820644
+latest,CartPole-v1,cuda-graph,3,10000,143.55,80.41173732733301
+latest,CartPole-v1,cuda-graph,3,20000,339.35,185.84678501389257
+latest,CartPole-v1,cuda-graph,3,30000,348.65,162.89391486485923
+latest,CartPole-v1,cuda-graph,3,40000,529.25,229.6703888184108
+latest,CartPole-v1,cuda-graph,3,50000,726.6,228.8832453457439
+latest,CartPole-v1,cuda-graph,3,60000,777.1,218.96960976354688
+latest,CartPole-v1,cuda-graph,3,70000,939.2,124.46389034575452
+latest,CartPole-v1,cuda-graph,3,80000,1000.0,0.0
+latest,CartPole-v1,cuda-graph,3,90000,1000.0,0.0
+latest,CartPole-v1,cuda-graph,3,100000,1000.0,0.0
+latest,CartPole-v1,cuda-graph,4,10000,484.15,231.7490614867728
+latest,CartPole-v1,cuda-graph,4,20000,399.05,218.43339373822857
+latest,CartPole-v1,cuda-graph,4,30000,443.55,143.37798819902585
+latest,CartPole-v1,cuda-graph,4,40000,410.65,197.32188804083546
+latest,CartPole-v1,cuda-graph,4,50000,502.0,217.50379307037383
+latest,CartPole-v1,cuda-graph,4,60000,526.25,220.56266116457698
+latest,CartPole-v1,cuda-graph,4,70000,519.4,214.6875403930093
+latest,CartPole-v1,cuda-graph,4,80000,623.85,224.36984534468976
+latest,CartPole-v1,cuda-graph,4,90000,700.9,213.45231317556622
+latest,CartPole-v1,cuda-graph,4,100000,555.75,141.47892952662596
+recon,CartPole-v1,guarded,0,10000,362.1,174.61354472090648
+recon,CartPole-v1,guarded,0,20000,380.0,172.79236094225925
+recon,CartPole-v1,guarded,0,30000,405.05,221.06616091116254
+recon,CartPole-v1,guarded,0,40000,350.9,104.08597407912366
+recon,CartPole-v1,guarded,0,50000,422.65,186.27862867221242
+recon,CartPole-v1,guarded,0,60000,329.9,101.72605369324026
+recon,CartPole-v1,guarded,0,70000,465.55,174.59967783475432
+recon,CartPole-v1,guarded,0,80000,361.1,131.5659150388124
+recon,CartPole-v1,guarded,0,90000,364.05,156.997603484894
+recon,CartPole-v1,guarded,0,100000,422.8,120.68951901470153
+recon,CartPole-v1,guarded,1,10000,389.15,188.25787500128646
+recon,CartPole-v1,guarded,1,20000,361.2,133.57642007480214
+recon,CartPole-v1,guarded,1,30000,443.25,145.90849015735856
+recon,CartPole-v1,guarded,1,40000,539.7,227.95922881076783
+recon,CartPole-v1,guarded,1,50000,494.65,195.95312577246634
+recon,CartPole-v1,guarded,1,60000,750.4,236.0634236810099
+recon,CartPole-v1,guarded,1,70000,569.15,220.26490301452932
+recon,CartPole-v1,guarded,1,80000,684.75,254.01454190656094
+recon,CartPole-v1,guarded,1,90000,602.0,165.8891195949873
+recon,CartPole-v1,guarded,1,100000,840.25,229.76789919394744
+recon,CartPole-v1,guarded,2,10000,396.25,208.23421308709095
+recon,CartPole-v1,guarded,2,20000,371.05,130.2622259137314
+recon,CartPole-v1,guarded,2,30000,467.45,225.55785843104644
+recon,CartPole-v1,guarded,2,40000,512.75,216.12863646449074
+recon,CartPole-v1,guarded,2,50000,608.1,223.8336212457816
+recon,CartPole-v1,guarded,2,60000,642.3,238.77627604098362
+recon,CartPole-v1,guarded,2,70000,632.6,254.7654607673497
+recon,CartPole-v1,guarded,2,80000,629.85,215.1321163843279
+recon,CartPole-v1,guarded,2,90000,738.1,217.1623586167732
+recon,CartPole-v1,guarded,2,100000,673.6,243.6453159820644
+recon,CartPole-v1,guarded,3,10000,143.55,80.41173732733301
+recon,CartPole-v1,guarded,3,20000,339.35,185.84678501389257
+recon,CartPole-v1,guarded,3,30000,348.65,162.89391486485923
+recon,CartPole-v1,guarded,3,40000,529.25,229.6703888184108
+recon,CartPole-v1,guarded,3,50000,726.6,228.8832453457439
+recon,CartPole-v1,guarded,3,60000,777.1,218.96960976354688
+recon,CartPole-v1,guarded,3,70000,939.2,124.46389034575452
+recon,CartPole-v1,guarded,3,80000,1000.0,0.0
+recon,CartPole-v1,guarded,3,90000,1000.0,0.0
+recon,CartPole-v1,guarded,3,100000,1000.0,0.0
+recon,CartPole-v1,guarded,4,10000,484.15,231.7490614867728
+recon,CartPole-v1,guarded,4,20000,399.05,218.43339373822857
+recon,CartPole-v1,guarded,4,30000,443.55,143.37798819902585
+recon,CartPole-v1,guarded,4,40000,410.65,197.32188804083546
+recon,CartPole-v1,guarded,4,50000,502.0,217.50379307037383
+recon,CartPole-v1,guarded,4,60000,526.25,220.56266116457698
+recon,CartPole-v1,guarded,4,70000,519.4,214.6875403930093
+recon,CartPole-v1,guarded,4,80000,623.85,224.36984534468976
+recon,CartPole-v1,guarded,4,90000,700.9,213.45231317556622
+recon,CartPole-v1,guarded,4,100000,555.75,141.47892952662596
+recon,CartPole-v1,forced,0,10000,362.1,174.61354472090648
+recon,CartPole-v1,forced,0,20000,380.0,172.79236094225925
+recon,CartPole-v1,forced,0,30000,405.05,221.06616091116254
+recon,CartPole-v1,forced,0,40000,350.9,104.08597407912366
+recon,CartPole-v1,forced,0,50000,422.65,186.27862867221242
+recon,CartPole-v1,forced,0,60000,329.9,101.72605369324026
+recon,CartPole-v1,forced,0,70000,465.55,174.59967783475432
+recon,CartPole-v1,forced,0,80000,361.1,131.5659150388124
+recon,CartPole-v1,forced,0,90000,364.05,156.997603484894
+recon,CartPole-v1,forced,0,100000,422.8,120.68951901470153
+recon,CartPole-v1,forced,1,10000,389.15,188.25787500128646
+recon,CartPole-v1,forced,1,20000,361.2,133.57642007480214
+recon,CartPole-v1,forced,1,30000,443.25,145.90849015735856
+recon,CartPole-v1,forced,1,40000,539.7,227.95922881076783
+recon,CartPole-v1,forced,1,50000,494.65,195.95312577246634
+recon,CartPole-v1,forced,1,60000,750.4,236.0634236810099
+recon,CartPole-v1,forced,1,70000,569.15,220.26490301452932
+recon,CartPole-v1,forced,1,80000,684.75,254.01454190656094
+recon,CartPole-v1,forced,1,90000,602.0,165.8891195949873
+recon,CartPole-v1,forced,1,100000,840.25,229.76789919394744
+recon,CartPole-v1,forced,2,10000,396.25,208.23421308709095
+recon,CartPole-v1,forced,2,20000,371.05,130.2622259137314
+recon,CartPole-v1,forced,2,30000,467.45,225.55785843104644
+recon,CartPole-v1,forced,2,40000,512.75,216.12863646449074
+recon,CartPole-v1,forced,2,50000,608.1,223.8336212457816
+recon,CartPole-v1,forced,2,60000,642.3,238.77627604098362
+recon,CartPole-v1,forced,2,70000,632.6,254.7654607673497
+recon,CartPole-v1,forced,2,80000,629.85,215.1321163843279
+recon,CartPole-v1,forced,2,90000,738.1,217.1623586167732
+recon,CartPole-v1,forced,2,100000,673.6,243.6453159820644
+recon,CartPole-v1,forced,3,10000,143.55,80.41173732733301
+recon,CartPole-v1,forced,3,20000,339.35,185.84678501389257
+recon,CartPole-v1,forced,3,30000,348.65,162.89391486485923
+recon,CartPole-v1,forced,3,40000,529.25,229.6703888184108
+recon,CartPole-v1,forced,3,50000,726.6,228.8832453457439
+recon,CartPole-v1,forced,3,60000,777.1,218.96960976354688
+recon,CartPole-v1,forced,3,70000,939.2,124.46389034575452
+recon,CartPole-v1,forced,3,80000,1000.0,0.0
+recon,CartPole-v1,forced,3,90000,1000.0,0.0
+recon,CartPole-v1,forced,3,100000,1000.0,0.0
+recon,CartPole-v1,forced,4,10000,484.15,231.7490614867728
+recon,CartPole-v1,forced,4,20000,399.05,218.43339373822857
+recon,CartPole-v1,forced,4,30000,443.55,143.37798819902585
+recon,CartPole-v1,forced,4,40000,410.65,197.32188804083546
+recon,CartPole-v1,forced,4,50000,502.0,217.50379307037383
+recon,CartPole-v1,forced,4,60000,526.25,220.56266116457698
+recon,CartPole-v1,forced,4,70000,519.4,214.6875403930093
+recon,CartPole-v1,forced,4,80000,623.85,224.36984534468976
+recon,CartPole-v1,forced,4,90000,700.9,213.45231317556622
+recon,CartPole-v1,forced,4,100000,555.75,141.47892952662596
+latest,MountainCar-v0,baseline,0,10000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,20000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,30000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,40000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,50000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,60000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,70000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,80000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,90000,-200.0,0.0
+latest,MountainCar-v0,baseline,0,100000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,10000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,20000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,30000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,40000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,50000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,60000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,70000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,80000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,90000,-200.0,0.0
+latest,MountainCar-v0,baseline,1,100000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,10000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,20000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,30000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,40000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,50000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,60000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,70000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,80000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,90000,-200.0,0.0
+latest,MountainCar-v0,baseline,2,100000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,10000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,20000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,30000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,40000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,50000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,60000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,70000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,80000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,90000,-200.0,0.0
+latest,MountainCar-v0,baseline,3,100000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,10000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,20000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,30000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,40000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,50000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,60000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,70000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,80000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,90000,-200.0,0.0
+latest,MountainCar-v0,baseline,4,100000,-200.0,0.0
+latest,MountainCar-v0,compile,0,10000,-200.0,0.0
+latest,MountainCar-v0,compile,0,20000,-200.0,0.0
+latest,MountainCar-v0,compile,0,30000,-200.0,0.0
+latest,MountainCar-v0,compile,0,40000,-200.0,0.0
+latest,MountainCar-v0,compile,0,50000,-200.0,0.0
+latest,MountainCar-v0,compile,0,60000,-200.0,0.0
+latest,MountainCar-v0,compile,0,70000,-200.0,0.0
+latest,MountainCar-v0,compile,0,80000,-200.0,0.0
+latest,MountainCar-v0,compile,0,90000,-200.0,0.0
+latest,MountainCar-v0,compile,0,100000,-200.0,0.0
+latest,MountainCar-v0,compile,1,10000,-200.0,0.0
+latest,MountainCar-v0,compile,1,20000,-200.0,0.0
+latest,MountainCar-v0,compile,1,30000,-200.0,0.0
+latest,MountainCar-v0,compile,1,40000,-200.0,0.0
+latest,MountainCar-v0,compile,1,50000,-200.0,0.0
+latest,MountainCar-v0,compile,1,60000,-200.0,0.0
+latest,MountainCar-v0,compile,1,70000,-200.0,0.0
+latest,MountainCar-v0,compile,1,80000,-200.0,0.0
+latest,MountainCar-v0,compile,1,90000,-200.0,0.0
+latest,MountainCar-v0,compile,1,100000,-200.0,0.0
+latest,MountainCar-v0,compile,2,10000,-200.0,0.0
+latest,MountainCar-v0,compile,2,20000,-200.0,0.0
+latest,MountainCar-v0,compile,2,30000,-200.0,0.0
+latest,MountainCar-v0,compile,2,40000,-200.0,0.0
+latest,MountainCar-v0,compile,2,50000,-200.0,0.0
+latest,MountainCar-v0,compile,2,60000,-200.0,0.0
+latest,MountainCar-v0,compile,2,70000,-200.0,0.0
+latest,MountainCar-v0,compile,2,80000,-200.0,0.0
+latest,MountainCar-v0,compile,2,90000,-200.0,0.0
+latest,MountainCar-v0,compile,2,100000,-200.0,0.0
+latest,MountainCar-v0,compile,3,10000,-200.0,0.0
+latest,MountainCar-v0,compile,3,20000,-200.0,0.0
+latest,MountainCar-v0,compile,3,30000,-200.0,0.0
+latest,MountainCar-v0,compile,3,40000,-200.0,0.0
+latest,MountainCar-v0,compile,3,50000,-200.0,0.0
+latest,MountainCar-v0,compile,3,60000,-200.0,0.0
+latest,MountainCar-v0,compile,3,70000,-200.0,0.0
+latest,MountainCar-v0,compile,3,80000,-200.0,0.0
+latest,MountainCar-v0,compile,3,90000,-200.0,0.0
+latest,MountainCar-v0,compile,3,100000,-200.0,0.0
+latest,MountainCar-v0,compile,4,10000,-200.0,0.0
+latest,MountainCar-v0,compile,4,20000,-200.0,0.0
+latest,MountainCar-v0,compile,4,30000,-200.0,0.0
+latest,MountainCar-v0,compile,4,40000,-200.0,0.0
+latest,MountainCar-v0,compile,4,50000,-200.0,0.0
+latest,MountainCar-v0,compile,4,60000,-200.0,0.0
+latest,MountainCar-v0,compile,4,70000,-200.0,0.0
+latest,MountainCar-v0,compile,4,80000,-200.0,0.0
+latest,MountainCar-v0,compile,4,90000,-200.0,0.0
+latest,MountainCar-v0,compile,4,100000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,10000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,20000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,30000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,40000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,50000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,60000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,70000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,80000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,90000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,0,100000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,10000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,20000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,30000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,40000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,50000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,60000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,70000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,80000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,90000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,1,100000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,10000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,20000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,30000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,40000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,50000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,60000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,70000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,80000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,90000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,2,100000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,10000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,20000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,30000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,40000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,50000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,60000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,70000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,80000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,90000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,3,100000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,10000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,20000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,30000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,40000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,50000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,60000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,70000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,80000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,90000,-200.0,0.0
+latest,MountainCar-v0,cuda-graph,4,100000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,10000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,20000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,30000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,40000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,50000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,60000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,70000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,80000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,90000,-200.0,0.0
+recon,MountainCar-v0,guarded,0,100000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,10000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,20000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,30000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,40000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,50000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,60000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,70000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,80000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,90000,-200.0,0.0
+recon,MountainCar-v0,guarded,1,100000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,10000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,20000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,30000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,40000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,50000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,60000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,70000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,80000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,90000,-200.0,0.0
+recon,MountainCar-v0,guarded,2,100000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,10000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,20000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,30000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,40000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,50000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,60000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,70000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,80000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,90000,-200.0,0.0
+recon,MountainCar-v0,guarded,3,100000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,10000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,20000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,30000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,40000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,50000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,60000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,70000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,80000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,90000,-200.0,0.0
+recon,MountainCar-v0,guarded,4,100000,-200.0,0.0
+recon,MountainCar-v0,forced,0,10000,-200.0,0.0
+recon,MountainCar-v0,forced,0,20000,-200.0,0.0
+recon,MountainCar-v0,forced,0,30000,-200.0,0.0
+recon,MountainCar-v0,forced,0,40000,-200.0,0.0
+recon,MountainCar-v0,forced,0,50000,-200.0,0.0
+recon,MountainCar-v0,forced,0,60000,-200.0,0.0
+recon,MountainCar-v0,forced,0,70000,-200.0,0.0
+recon,MountainCar-v0,forced,0,80000,-200.0,0.0
+recon,MountainCar-v0,forced,0,90000,-200.0,0.0
+recon,MountainCar-v0,forced,0,100000,-200.0,0.0
+recon,MountainCar-v0,forced,1,10000,-200.0,0.0
+recon,MountainCar-v0,forced,1,20000,-200.0,0.0
+recon,MountainCar-v0,forced,1,30000,-200.0,0.0
+recon,MountainCar-v0,forced,1,40000,-200.0,0.0
+recon,MountainCar-v0,forced,1,50000,-200.0,0.0
+recon,MountainCar-v0,forced,1,60000,-200.0,0.0
+recon,MountainCar-v0,forced,1,70000,-200.0,0.0
+recon,MountainCar-v0,forced,1,80000,-200.0,0.0
+recon,MountainCar-v0,forced,1,90000,-200.0,0.0
+recon,MountainCar-v0,forced,1,100000,-200.0,0.0
+recon,MountainCar-v0,forced,2,10000,-200.0,0.0
+recon,MountainCar-v0,forced,2,20000,-200.0,0.0
+recon,MountainCar-v0,forced,2,30000,-200.0,0.0
+recon,MountainCar-v0,forced,2,40000,-200.0,0.0
+recon,MountainCar-v0,forced,2,50000,-200.0,0.0
+recon,MountainCar-v0,forced,2,60000,-200.0,0.0
+recon,MountainCar-v0,forced,2,70000,-200.0,0.0
+recon,MountainCar-v0,forced,2,80000,-200.0,0.0
+recon,MountainCar-v0,forced,2,90000,-200.0,0.0
+recon,MountainCar-v0,forced,2,100000,-200.0,0.0
+recon,MountainCar-v0,forced,3,10000,-200.0,0.0
+recon,MountainCar-v0,forced,3,20000,-200.0,0.0
+recon,MountainCar-v0,forced,3,30000,-200.0,0.0
+recon,MountainCar-v0,forced,3,40000,-200.0,0.0
+recon,MountainCar-v0,forced,3,50000,-200.0,0.0
+recon,MountainCar-v0,forced,3,60000,-200.0,0.0
+recon,MountainCar-v0,forced,3,70000,-200.0,0.0
+recon,MountainCar-v0,forced,3,80000,-200.0,0.0
+recon,MountainCar-v0,forced,3,90000,-200.0,0.0
+recon,MountainCar-v0,forced,3,100000,-200.0,0.0
+recon,MountainCar-v0,forced,4,10000,-200.0,0.0
+recon,MountainCar-v0,forced,4,20000,-200.0,0.0
+recon,MountainCar-v0,forced,4,30000,-200.0,0.0
+recon,MountainCar-v0,forced,4,40000,-200.0,0.0
+recon,MountainCar-v0,forced,4,50000,-200.0,0.0
+recon,MountainCar-v0,forced,4,60000,-200.0,0.0
+recon,MountainCar-v0,forced,4,70000,-200.0,0.0
+recon,MountainCar-v0,forced,4,80000,-200.0,0.0
+recon,MountainCar-v0,forced,4,90000,-200.0,0.0
+recon,MountainCar-v0,forced,4,100000,-200.0,0.0
+latest,BSuite Memory,baseline,0,10000,1.0,0.0
+latest,BSuite Memory,baseline,0,20000,1.0,0.0
+latest,BSuite Memory,baseline,0,30000,1.0,0.0
+latest,BSuite Memory,baseline,0,40000,1.0,0.0
+latest,BSuite Memory,baseline,0,50000,1.0,0.0
+latest,BSuite Memory,baseline,0,60000,1.0,0.0
+latest,BSuite Memory,baseline,0,70000,1.0,0.0
+latest,BSuite Memory,baseline,0,80000,1.0,0.0
+latest,BSuite Memory,baseline,0,90000,1.0,0.0
+latest,BSuite Memory,baseline,0,100000,1.0,0.0
+latest,BSuite Memory,baseline,1,10000,1.0,0.0
+latest,BSuite Memory,baseline,1,20000,1.0,0.0
+latest,BSuite Memory,baseline,1,30000,1.0,0.0
+latest,BSuite Memory,baseline,1,40000,1.0,0.0
+latest,BSuite Memory,baseline,1,50000,1.0,0.0
+latest,BSuite Memory,baseline,1,60000,1.0,0.0
+latest,BSuite Memory,baseline,1,70000,1.0,0.0
+latest,BSuite Memory,baseline,1,80000,1.0,0.0
+latest,BSuite Memory,baseline,1,90000,1.0,0.0
+latest,BSuite Memory,baseline,1,100000,1.0,0.0
+latest,BSuite Memory,baseline,2,10000,1.0,0.0
+latest,BSuite Memory,baseline,2,20000,1.0,0.0
+latest,BSuite Memory,baseline,2,30000,1.0,0.0
+latest,BSuite Memory,baseline,2,40000,1.0,0.0
+latest,BSuite Memory,baseline,2,50000,1.0,0.0
+latest,BSuite Memory,baseline,2,60000,1.0,0.0
+latest,BSuite Memory,baseline,2,70000,1.0,0.0
+latest,BSuite Memory,baseline,2,80000,1.0,0.0
+latest,BSuite Memory,baseline,2,90000,1.0,0.0
+latest,BSuite Memory,baseline,2,100000,1.0,0.0
+latest,BSuite Memory,baseline,3,10000,1.0,0.0
+latest,BSuite Memory,baseline,3,20000,1.0,0.0
+latest,BSuite Memory,baseline,3,30000,1.0,0.0
+latest,BSuite Memory,baseline,3,40000,1.0,0.0
+latest,BSuite Memory,baseline,3,50000,1.0,0.0
+latest,BSuite Memory,baseline,3,60000,1.0,0.0
+latest,BSuite Memory,baseline,3,70000,1.0,0.0
+latest,BSuite Memory,baseline,3,80000,1.0,0.0
+latest,BSuite Memory,baseline,3,90000,1.0,0.0
+latest,BSuite Memory,baseline,3,100000,1.0,0.0
+latest,BSuite Memory,baseline,4,10000,1.0,0.0
+latest,BSuite Memory,baseline,4,20000,1.0,0.0
+latest,BSuite Memory,baseline,4,30000,1.0,0.0
+latest,BSuite Memory,baseline,4,40000,1.0,0.0
+latest,BSuite Memory,baseline,4,50000,1.0,0.0
+latest,BSuite Memory,baseline,4,60000,1.0,0.0
+latest,BSuite Memory,baseline,4,70000,1.0,0.0
+latest,BSuite Memory,baseline,4,80000,1.0,0.0
+latest,BSuite Memory,baseline,4,90000,1.0,0.0
+latest,BSuite Memory,baseline,4,100000,1.0,0.0
+latest,BSuite Memory,compile,0,10000,1.0,0.0
+latest,BSuite Memory,compile,0,20000,1.0,0.0
+latest,BSuite Memory,compile,0,30000,1.0,0.0
+latest,BSuite Memory,compile,0,40000,1.0,0.0
+latest,BSuite Memory,compile,0,50000,1.0,0.0
+latest,BSuite Memory,compile,0,60000,1.0,0.0
+latest,BSuite Memory,compile,0,70000,1.0,0.0
+latest,BSuite Memory,compile,0,80000,1.0,0.0
+latest,BSuite Memory,compile,0,90000,1.0,0.0
+latest,BSuite Memory,compile,0,100000,1.0,0.0
+latest,BSuite Memory,compile,1,10000,1.0,0.0
+latest,BSuite Memory,compile,1,20000,1.0,0.0
+latest,BSuite Memory,compile,1,30000,1.0,0.0
+latest,BSuite Memory,compile,1,40000,1.0,0.0
+latest,BSuite Memory,compile,1,50000,1.0,0.0
+latest,BSuite Memory,compile,1,60000,1.0,0.0
+latest,BSuite Memory,compile,1,70000,1.0,0.0
+latest,BSuite Memory,compile,1,80000,1.0,0.0
+latest,BSuite Memory,compile,1,90000,1.0,0.0
+latest,BSuite Memory,compile,1,100000,1.0,0.0
+latest,BSuite Memory,compile,2,10000,1.0,0.0
+latest,BSuite Memory,compile,2,20000,1.0,0.0
+latest,BSuite Memory,compile,2,30000,1.0,0.0
+latest,BSuite Memory,compile,2,40000,1.0,0.0
+latest,BSuite Memory,compile,2,50000,1.0,0.0
+latest,BSuite Memory,compile,2,60000,1.0,0.0
+latest,BSuite Memory,compile,2,70000,1.0,0.0
+latest,BSuite Memory,compile,2,80000,1.0,0.0
+latest,BSuite Memory,compile,2,90000,1.0,0.0
+latest,BSuite Memory,compile,2,100000,1.0,0.0
+latest,BSuite Memory,compile,3,10000,1.0,0.0
+latest,BSuite Memory,compile,3,20000,1.0,0.0
+latest,BSuite Memory,compile,3,30000,1.0,0.0
+latest,BSuite Memory,compile,3,40000,1.0,0.0
+latest,BSuite Memory,compile,3,50000,1.0,0.0
+latest,BSuite Memory,compile,3,60000,1.0,0.0
+latest,BSuite Memory,compile,3,70000,1.0,0.0
+latest,BSuite Memory,compile,3,80000,1.0,0.0
+latest,BSuite Memory,compile,3,90000,1.0,0.0
+latest,BSuite Memory,compile,3,100000,1.0,0.0
+latest,BSuite Memory,compile,4,10000,1.0,0.0
+latest,BSuite Memory,compile,4,20000,1.0,0.0
+latest,BSuite Memory,compile,4,30000,1.0,0.0
+latest,BSuite Memory,compile,4,40000,1.0,0.0
+latest,BSuite Memory,compile,4,50000,1.0,0.0
+latest,BSuite Memory,compile,4,60000,1.0,0.0
+latest,BSuite Memory,compile,4,70000,1.0,0.0
+latest,BSuite Memory,compile,4,80000,1.0,0.0
+latest,BSuite Memory,compile,4,90000,1.0,0.0
+latest,BSuite Memory,compile,4,100000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,10000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,20000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,30000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,40000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,50000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,60000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,70000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,80000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,90000,1.0,0.0
+latest,BSuite Memory,cuda-graph,0,100000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,10000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,20000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,30000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,40000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,50000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,60000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,70000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,80000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,90000,1.0,0.0
+latest,BSuite Memory,cuda-graph,1,100000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,10000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,20000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,30000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,40000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,50000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,60000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,70000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,80000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,90000,1.0,0.0
+latest,BSuite Memory,cuda-graph,2,100000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,10000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,20000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,30000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,40000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,50000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,60000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,70000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,80000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,90000,1.0,0.0
+latest,BSuite Memory,cuda-graph,3,100000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,10000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,20000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,30000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,40000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,50000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,60000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,70000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,80000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,90000,1.0,0.0
+latest,BSuite Memory,cuda-graph,4,100000,1.0,0.0
+recon,BSuite Memory,guarded,0,10000,1.0,0.0
+recon,BSuite Memory,guarded,0,20000,1.0,0.0
+recon,BSuite Memory,guarded,0,30000,1.0,0.0
+recon,BSuite Memory,guarded,0,40000,1.0,0.0
+recon,BSuite Memory,guarded,0,50000,1.0,0.0
+recon,BSuite Memory,guarded,0,60000,1.0,0.0
+recon,BSuite Memory,guarded,0,70000,1.0,0.0
+recon,BSuite Memory,guarded,0,80000,1.0,0.0
+recon,BSuite Memory,guarded,0,90000,1.0,0.0
+recon,BSuite Memory,guarded,0,100000,1.0,0.0
+recon,BSuite Memory,guarded,1,10000,1.0,0.0
+recon,BSuite Memory,guarded,1,20000,1.0,0.0
+recon,BSuite Memory,guarded,1,30000,1.0,0.0
+recon,BSuite Memory,guarded,1,40000,1.0,0.0
+recon,BSuite Memory,guarded,1,50000,1.0,0.0
+recon,BSuite Memory,guarded,1,60000,1.0,0.0
+recon,BSuite Memory,guarded,1,70000,1.0,0.0
+recon,BSuite Memory,guarded,1,80000,1.0,0.0
+recon,BSuite Memory,guarded,1,90000,1.0,0.0
+recon,BSuite Memory,guarded,1,100000,1.0,0.0
+recon,BSuite Memory,guarded,2,10000,1.0,0.0
+recon,BSuite Memory,guarded,2,20000,1.0,0.0
+recon,BSuite Memory,guarded,2,30000,1.0,0.0
+recon,BSuite Memory,guarded,2,40000,1.0,0.0
+recon,BSuite Memory,guarded,2,50000,1.0,0.0
+recon,BSuite Memory,guarded,2,60000,1.0,0.0
+recon,BSuite Memory,guarded,2,70000,1.0,0.0
+recon,BSuite Memory,guarded,2,80000,1.0,0.0
+recon,BSuite Memory,guarded,2,90000,1.0,0.0
+recon,BSuite Memory,guarded,2,100000,1.0,0.0
+recon,BSuite Memory,guarded,3,10000,1.0,0.0
+recon,BSuite Memory,guarded,3,20000,1.0,0.0
+recon,BSuite Memory,guarded,3,30000,1.0,0.0
+recon,BSuite Memory,guarded,3,40000,1.0,0.0
+recon,BSuite Memory,guarded,3,50000,1.0,0.0
+recon,BSuite Memory,guarded,3,60000,1.0,0.0
+recon,BSuite Memory,guarded,3,70000,1.0,0.0
+recon,BSuite Memory,guarded,3,80000,1.0,0.0
+recon,BSuite Memory,guarded,3,90000,1.0,0.0
+recon,BSuite Memory,guarded,3,100000,1.0,0.0
+recon,BSuite Memory,guarded,4,10000,1.0,0.0
+recon,BSuite Memory,guarded,4,20000,1.0,0.0
+recon,BSuite Memory,guarded,4,30000,1.0,0.0
+recon,BSuite Memory,guarded,4,40000,1.0,0.0
+recon,BSuite Memory,guarded,4,50000,1.0,0.0
+recon,BSuite Memory,guarded,4,60000,1.0,0.0
+recon,BSuite Memory,guarded,4,70000,1.0,0.0
+recon,BSuite Memory,guarded,4,80000,1.0,0.0
+recon,BSuite Memory,guarded,4,90000,1.0,0.0
+recon,BSuite Memory,guarded,4,100000,1.0,0.0
+recon,BSuite Memory,forced,0,10000,1.0,0.0
+recon,BSuite Memory,forced,0,20000,1.0,0.0
+recon,BSuite Memory,forced,0,30000,1.0,0.0
+recon,BSuite Memory,forced,0,40000,1.0,0.0
+recon,BSuite Memory,forced,0,50000,1.0,0.0
+recon,BSuite Memory,forced,0,60000,1.0,0.0
+recon,BSuite Memory,forced,0,70000,1.0,0.0
+recon,BSuite Memory,forced,0,80000,1.0,0.0
+recon,BSuite Memory,forced,0,90000,1.0,0.0
+recon,BSuite Memory,forced,0,100000,1.0,0.0
+recon,BSuite Memory,forced,1,10000,1.0,0.0
+recon,BSuite Memory,forced,1,20000,1.0,0.0
+recon,BSuite Memory,forced,1,30000,1.0,0.0
+recon,BSuite Memory,forced,1,40000,1.0,0.0
+recon,BSuite Memory,forced,1,50000,1.0,0.0
+recon,BSuite Memory,forced,1,60000,1.0,0.0
+recon,BSuite Memory,forced,1,70000,1.0,0.0
+recon,BSuite Memory,forced,1,80000,1.0,0.0
+recon,BSuite Memory,forced,1,90000,1.0,0.0
+recon,BSuite Memory,forced,1,100000,1.0,0.0
+recon,BSuite Memory,forced,2,10000,1.0,0.0
+recon,BSuite Memory,forced,2,20000,1.0,0.0
+recon,BSuite Memory,forced,2,30000,1.0,0.0
+recon,BSuite Memory,forced,2,40000,1.0,0.0
+recon,BSuite Memory,forced,2,50000,1.0,0.0
+recon,BSuite Memory,forced,2,60000,1.0,0.0
+recon,BSuite Memory,forced,2,70000,1.0,0.0
+recon,BSuite Memory,forced,2,80000,1.0,0.0
+recon,BSuite Memory,forced,2,90000,1.0,0.0
+recon,BSuite Memory,forced,2,100000,1.0,0.0
+recon,BSuite Memory,forced,3,10000,1.0,0.0
+recon,BSuite Memory,forced,3,20000,1.0,0.0
+recon,BSuite Memory,forced,3,30000,1.0,0.0
+recon,BSuite Memory,forced,3,40000,1.0,0.0
+recon,BSuite Memory,forced,3,50000,1.0,0.0
+recon,BSuite Memory,forced,3,60000,1.0,0.0
+recon,BSuite Memory,forced,3,70000,1.0,0.0
+recon,BSuite Memory,forced,3,80000,1.0,0.0
+recon,BSuite Memory,forced,3,90000,1.0,0.0
+recon,BSuite Memory,forced,3,100000,1.0,0.0
+recon,BSuite Memory,forced,4,10000,1.0,0.0
+recon,BSuite Memory,forced,4,20000,1.0,0.0
+recon,BSuite Memory,forced,4,30000,1.0,0.0
+recon,BSuite Memory,forced,4,40000,1.0,0.0
+recon,BSuite Memory,forced,4,50000,1.0,0.0
+recon,BSuite Memory,forced,4,60000,1.0,0.0
+recon,BSuite Memory,forced,4,70000,1.0,0.0
+recon,BSuite Memory,forced,4,80000,1.0,0.0
+recon,BSuite Memory,forced,4,90000,1.0,0.0
+recon,BSuite Memory,forced,4,100000,1.0,0.0
+latest,BSuite Catch,baseline,0,10000,0.6,0.8000000000000002
+latest,BSuite Catch,baseline,0,20000,1.0,0.0
+latest,BSuite Catch,baseline,0,30000,0.8,0.6000000000000001
+latest,BSuite Catch,baseline,0,40000,1.0,0.0
+latest,BSuite Catch,baseline,0,50000,1.0,0.0
+latest,BSuite Catch,baseline,0,60000,1.0,0.0
+latest,BSuite Catch,baseline,0,70000,1.0,0.0
+latest,BSuite Catch,baseline,0,80000,1.0,0.0
+latest,BSuite Catch,baseline,0,90000,1.0,0.0
+latest,BSuite Catch,baseline,0,100000,1.0,0.0
+latest,BSuite Catch,baseline,1,10000,0.1,0.9949874371066201
+latest,BSuite Catch,baseline,1,20000,0.7,0.714142842854285
+latest,BSuite Catch,baseline,1,30000,0.7,0.714142842854285
+latest,BSuite Catch,baseline,1,40000,1.0,0.0
+latest,BSuite Catch,baseline,1,50000,1.0,0.0
+latest,BSuite Catch,baseline,1,60000,1.0,0.0
+latest,BSuite Catch,baseline,1,70000,1.0,0.0
+latest,BSuite Catch,baseline,1,80000,1.0,0.0
+latest,BSuite Catch,baseline,1,90000,1.0,0.0
+latest,BSuite Catch,baseline,1,100000,1.0,0.0
+latest,BSuite Catch,baseline,2,10000,1.0,0.0
+latest,BSuite Catch,baseline,2,20000,0.5,0.8660254037844386
+latest,BSuite Catch,baseline,2,30000,1.0,0.0
+latest,BSuite Catch,baseline,2,40000,1.0,0.0
+latest,BSuite Catch,baseline,2,50000,1.0,0.0
+latest,BSuite Catch,baseline,2,60000,1.0,0.0
+latest,BSuite Catch,baseline,2,70000,1.0,0.0
+latest,BSuite Catch,baseline,2,80000,1.0,0.0
+latest,BSuite Catch,baseline,2,90000,1.0,0.0
+latest,BSuite Catch,baseline,2,100000,1.0,0.0
+latest,BSuite Catch,baseline,3,10000,0.2,0.9797958971132713
+latest,BSuite Catch,baseline,3,20000,-0.1,0.99498743710662
+latest,BSuite Catch,baseline,3,30000,1.0,0.0
+latest,BSuite Catch,baseline,3,40000,1.0,0.0
+latest,BSuite Catch,baseline,3,50000,1.0,0.0
+latest,BSuite Catch,baseline,3,60000,1.0,0.0
+latest,BSuite Catch,baseline,3,70000,1.0,0.0
+latest,BSuite Catch,baseline,3,80000,1.0,0.0
+latest,BSuite Catch,baseline,3,90000,1.0,0.0
+latest,BSuite Catch,baseline,3,100000,1.0,0.0
+latest,BSuite Catch,baseline,4,10000,-0.4,0.9165151389911679
+latest,BSuite Catch,baseline,4,20000,1.0,0.0
+latest,BSuite Catch,baseline,4,30000,0.6,0.8000000000000002
+latest,BSuite Catch,baseline,4,40000,0.9,0.4358898943540673
+latest,BSuite Catch,baseline,4,50000,1.0,0.0
+latest,BSuite Catch,baseline,4,60000,1.0,0.0
+latest,BSuite Catch,baseline,4,70000,1.0,0.0
+latest,BSuite Catch,baseline,4,80000,1.0,0.0
+latest,BSuite Catch,baseline,4,90000,1.0,0.0
+latest,BSuite Catch,baseline,4,100000,1.0,0.0
+latest,BSuite Catch,compile,0,10000,0.6,0.8000000000000002
+latest,BSuite Catch,compile,0,20000,1.0,0.0
+latest,BSuite Catch,compile,0,30000,0.8,0.6000000000000001
+latest,BSuite Catch,compile,0,40000,1.0,0.0
+latest,BSuite Catch,compile,0,50000,1.0,0.0
+latest,BSuite Catch,compile,0,60000,1.0,0.0
+latest,BSuite Catch,compile,0,70000,1.0,0.0
+latest,BSuite Catch,compile,0,80000,1.0,0.0
+latest,BSuite Catch,compile,0,90000,1.0,0.0
+latest,BSuite Catch,compile,0,100000,1.0,0.0
+latest,BSuite Catch,compile,1,10000,0.1,0.9949874371066201
+latest,BSuite Catch,compile,1,20000,0.7,0.714142842854285
+latest,BSuite Catch,compile,1,30000,0.7,0.714142842854285
+latest,BSuite Catch,compile,1,40000,1.0,0.0
+latest,BSuite Catch,compile,1,50000,1.0,0.0
+latest,BSuite Catch,compile,1,60000,1.0,0.0
+latest,BSuite Catch,compile,1,70000,1.0,0.0
+latest,BSuite Catch,compile,1,80000,1.0,0.0
+latest,BSuite Catch,compile,1,90000,1.0,0.0
+latest,BSuite Catch,compile,1,100000,1.0,0.0
+latest,BSuite Catch,compile,2,10000,1.0,0.0
+latest,BSuite Catch,compile,2,20000,0.5,0.8660254037844386
+latest,BSuite Catch,compile,2,30000,1.0,0.0
+latest,BSuite Catch,compile,2,40000,1.0,0.0
+latest,BSuite Catch,compile,2,50000,1.0,0.0
+latest,BSuite Catch,compile,2,60000,1.0,0.0
+latest,BSuite Catch,compile,2,70000,1.0,0.0
+latest,BSuite Catch,compile,2,80000,1.0,0.0
+latest,BSuite Catch,compile,2,90000,1.0,0.0
+latest,BSuite Catch,compile,2,100000,1.0,0.0
+latest,BSuite Catch,compile,3,10000,0.2,0.9797958971132713
+latest,BSuite Catch,compile,3,20000,-0.1,0.99498743710662
+latest,BSuite Catch,compile,3,30000,1.0,0.0
+latest,BSuite Catch,compile,3,40000,1.0,0.0
+latest,BSuite Catch,compile,3,50000,1.0,0.0
+latest,BSuite Catch,compile,3,60000,1.0,0.0
+latest,BSuite Catch,compile,3,70000,1.0,0.0
+latest,BSuite Catch,compile,3,80000,1.0,0.0
+latest,BSuite Catch,compile,3,90000,1.0,0.0
+latest,BSuite Catch,compile,3,100000,1.0,0.0
+latest,BSuite Catch,compile,4,10000,-0.4,0.9165151389911679
+latest,BSuite Catch,compile,4,20000,1.0,0.0
+latest,BSuite Catch,compile,4,30000,0.6,0.8000000000000002
+latest,BSuite Catch,compile,4,40000,0.9,0.4358898943540673
+latest,BSuite Catch,compile,4,50000,1.0,0.0
+latest,BSuite Catch,compile,4,60000,1.0,0.0
+latest,BSuite Catch,compile,4,70000,1.0,0.0
+latest,BSuite Catch,compile,4,80000,1.0,0.0
+latest,BSuite Catch,compile,4,90000,1.0,0.0
+latest,BSuite Catch,compile,4,100000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,10000,0.6,0.8000000000000002
+latest,BSuite Catch,cuda-graph,0,20000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,30000,0.8,0.6000000000000001
+latest,BSuite Catch,cuda-graph,0,40000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,50000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,60000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,70000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,80000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,90000,1.0,0.0
+latest,BSuite Catch,cuda-graph,0,100000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,10000,0.1,0.9949874371066201
+latest,BSuite Catch,cuda-graph,1,20000,0.7,0.714142842854285
+latest,BSuite Catch,cuda-graph,1,30000,0.7,0.714142842854285
+latest,BSuite Catch,cuda-graph,1,40000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,50000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,60000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,70000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,80000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,90000,1.0,0.0
+latest,BSuite Catch,cuda-graph,1,100000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,10000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,20000,0.5,0.8660254037844386
+latest,BSuite Catch,cuda-graph,2,30000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,40000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,50000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,60000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,70000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,80000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,90000,1.0,0.0
+latest,BSuite Catch,cuda-graph,2,100000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,10000,0.2,0.9797958971132713
+latest,BSuite Catch,cuda-graph,3,20000,-0.1,0.99498743710662
+latest,BSuite Catch,cuda-graph,3,30000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,40000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,50000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,60000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,70000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,80000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,90000,1.0,0.0
+latest,BSuite Catch,cuda-graph,3,100000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,10000,-0.4,0.9165151389911679
+latest,BSuite Catch,cuda-graph,4,20000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,30000,0.6,0.8000000000000002
+latest,BSuite Catch,cuda-graph,4,40000,0.9,0.4358898943540673
+latest,BSuite Catch,cuda-graph,4,50000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,60000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,70000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,80000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,90000,1.0,0.0
+latest,BSuite Catch,cuda-graph,4,100000,1.0,0.0
+recon,BSuite Catch,guarded,0,10000,0.6,0.8000000000000002
+recon,BSuite Catch,guarded,0,20000,1.0,0.0
+recon,BSuite Catch,guarded,0,30000,0.8,0.6000000000000001
+recon,BSuite Catch,guarded,0,40000,1.0,0.0
+recon,BSuite Catch,guarded,0,50000,1.0,0.0
+recon,BSuite Catch,guarded,0,60000,1.0,0.0
+recon,BSuite Catch,guarded,0,70000,1.0,0.0
+recon,BSuite Catch,guarded,0,80000,1.0,0.0
+recon,BSuite Catch,guarded,0,90000,1.0,0.0
+recon,BSuite Catch,guarded,0,100000,1.0,0.0
+recon,BSuite Catch,guarded,1,10000,0.1,0.9949874371066201
+recon,BSuite Catch,guarded,1,20000,0.7,0.714142842854285
+recon,BSuite Catch,guarded,1,30000,0.7,0.714142842854285
+recon,BSuite Catch,guarded,1,40000,1.0,0.0
+recon,BSuite Catch,guarded,1,50000,1.0,0.0
+recon,BSuite Catch,guarded,1,60000,1.0,0.0
+recon,BSuite Catch,guarded,1,70000,1.0,0.0
+recon,BSuite Catch,guarded,1,80000,1.0,0.0
+recon,BSuite Catch,guarded,1,90000,1.0,0.0
+recon,BSuite Catch,guarded,1,100000,1.0,0.0
+recon,BSuite Catch,guarded,2,10000,1.0,0.0
+recon,BSuite Catch,guarded,2,20000,0.5,0.8660254037844386
+recon,BSuite Catch,guarded,2,30000,1.0,0.0
+recon,BSuite Catch,guarded,2,40000,1.0,0.0
+recon,BSuite Catch,guarded,2,50000,1.0,0.0
+recon,BSuite Catch,guarded,2,60000,1.0,0.0
+recon,BSuite Catch,guarded,2,70000,1.0,0.0
+recon,BSuite Catch,guarded,2,80000,1.0,0.0
+recon,BSuite Catch,guarded,2,90000,1.0,0.0
+recon,BSuite Catch,guarded,2,100000,1.0,0.0
+recon,BSuite Catch,guarded,3,10000,0.2,0.9797958971132713
+recon,BSuite Catch,guarded,3,20000,-0.1,0.99498743710662
+recon,BSuite Catch,guarded,3,30000,1.0,0.0
+recon,BSuite Catch,guarded,3,40000,1.0,0.0
+recon,BSuite Catch,guarded,3,50000,1.0,0.0
+recon,BSuite Catch,guarded,3,60000,1.0,0.0
+recon,BSuite Catch,guarded,3,70000,1.0,0.0
+recon,BSuite Catch,guarded,3,80000,1.0,0.0
+recon,BSuite Catch,guarded,3,90000,1.0,0.0
+recon,BSuite Catch,guarded,3,100000,1.0,0.0
+recon,BSuite Catch,guarded,4,10000,-0.4,0.9165151389911679
+recon,BSuite Catch,guarded,4,20000,1.0,0.0
+recon,BSuite Catch,guarded,4,30000,0.6,0.8000000000000002
+recon,BSuite Catch,guarded,4,40000,0.9,0.4358898943540673
+recon,BSuite Catch,guarded,4,50000,1.0,0.0
+recon,BSuite Catch,guarded,4,60000,1.0,0.0
+recon,BSuite Catch,guarded,4,70000,1.0,0.0
+recon,BSuite Catch,guarded,4,80000,1.0,0.0
+recon,BSuite Catch,guarded,4,90000,1.0,0.0
+recon,BSuite Catch,guarded,4,100000,1.0,0.0
+recon,BSuite Catch,forced,0,10000,0.6,0.8000000000000002
+recon,BSuite Catch,forced,0,20000,1.0,0.0
+recon,BSuite Catch,forced,0,30000,0.8,0.6000000000000001
+recon,BSuite Catch,forced,0,40000,1.0,0.0
+recon,BSuite Catch,forced,0,50000,1.0,0.0
+recon,BSuite Catch,forced,0,60000,1.0,0.0
+recon,BSuite Catch,forced,0,70000,1.0,0.0
+recon,BSuite Catch,forced,0,80000,1.0,0.0
+recon,BSuite Catch,forced,0,90000,1.0,0.0
+recon,BSuite Catch,forced,0,100000,1.0,0.0
+recon,BSuite Catch,forced,1,10000,0.1,0.9949874371066201
+recon,BSuite Catch,forced,1,20000,0.7,0.714142842854285
+recon,BSuite Catch,forced,1,30000,0.7,0.714142842854285
+recon,BSuite Catch,forced,1,40000,1.0,0.0
+recon,BSuite Catch,forced,1,50000,1.0,0.0
+recon,BSuite Catch,forced,1,60000,1.0,0.0
+recon,BSuite Catch,forced,1,70000,1.0,0.0
+recon,BSuite Catch,forced,1,80000,1.0,0.0
+recon,BSuite Catch,forced,1,90000,1.0,0.0
+recon,BSuite Catch,forced,1,100000,1.0,0.0
+recon,BSuite Catch,forced,2,10000,1.0,0.0
+recon,BSuite Catch,forced,2,20000,0.5,0.8660254037844386
+recon,BSuite Catch,forced,2,30000,1.0,0.0
+recon,BSuite Catch,forced,2,40000,1.0,0.0
+recon,BSuite Catch,forced,2,50000,1.0,0.0
+recon,BSuite Catch,forced,2,60000,1.0,0.0
+recon,BSuite Catch,forced,2,70000,1.0,0.0
+recon,BSuite Catch,forced,2,80000,1.0,0.0
+recon,BSuite Catch,forced,2,90000,1.0,0.0
+recon,BSuite Catch,forced,2,100000,1.0,0.0
+recon,BSuite Catch,forced,3,10000,0.2,0.9797958971132713
+recon,BSuite Catch,forced,3,20000,-0.1,0.99498743710662
+recon,BSuite Catch,forced,3,30000,1.0,0.0
+recon,BSuite Catch,forced,3,40000,1.0,0.0
+recon,BSuite Catch,forced,3,50000,1.0,0.0
+recon,BSuite Catch,forced,3,60000,1.0,0.0
+recon,BSuite Catch,forced,3,70000,1.0,0.0
+recon,BSuite Catch,forced,3,80000,1.0,0.0
+recon,BSuite Catch,forced,3,90000,1.0,0.0
+recon,BSuite Catch,forced,3,100000,1.0,0.0
+recon,BSuite Catch,forced,4,10000,-0.4,0.9165151389911679
+recon,BSuite Catch,forced,4,20000,1.0,0.0
+recon,BSuite Catch,forced,4,30000,0.6,0.8000000000000002
+recon,BSuite Catch,forced,4,40000,0.9,0.4358898943540673
+recon,BSuite Catch,forced,4,50000,1.0,0.0
+recon,BSuite Catch,forced,4,60000,1.0,0.0
+recon,BSuite Catch,forced,4,70000,1.0,0.0
+recon,BSuite Catch,forced,4,80000,1.0,0.0
+recon,BSuite Catch,forced,4,90000,1.0,0.0
+recon,BSuite Catch,forced,4,100000,1.0,0.0
+latest,HalfCheetah-v2,baseline,0,10000,-0.5785277856765133,0.8109512489122055
+latest,HalfCheetah-v2,baseline,0,20000,-0.6180994159825941,0.5161394342726678
+latest,HalfCheetah-v2,baseline,0,30000,-1.6782939821570584,0.66993111685861
+latest,HalfCheetah-v2,baseline,0,40000,-5.467601879809351,1.1196456025024555
+latest,HalfCheetah-v2,baseline,0,50000,-3.1744200213583738,5.065400272073523
+latest,HalfCheetah-v2,baseline,0,60000,-5.329438487336446,8.444995478590647
+latest,HalfCheetah-v2,baseline,0,70000,-2.5246313443046517,8.53137371503904
+latest,HalfCheetah-v2,baseline,0,80000,-7.712383818086377,7.161237118758877
+latest,HalfCheetah-v2,baseline,0,90000,-12.33107650325405,9.066624067182813
+latest,HalfCheetah-v2,baseline,0,100000,-12.685389241482888,8.936820560684508
+latest,HalfCheetah-v2,baseline,1,10000,-0.948106512313827,0.7364170089558806
+latest,HalfCheetah-v2,baseline,1,20000,-0.5015030263715187,0.7649190439677525
+latest,HalfCheetah-v2,baseline,1,30000,-2.1990934296802527,0.9905921800592177
+latest,HalfCheetah-v2,baseline,1,40000,-2.256948516078869,1.003986613174114
+latest,HalfCheetah-v2,baseline,1,50000,-4.9339645247421124,0.7617901952488303
+latest,HalfCheetah-v2,baseline,1,60000,-7.631798901757892,1.1911124395162058
+latest,HalfCheetah-v2,baseline,1,70000,-13.06810271088285,4.2957597902362314
+latest,HalfCheetah-v2,baseline,1,80000,58.98193281046889,21.01799685160701
+latest,HalfCheetah-v2,baseline,1,90000,-24.79996218033053,4.641240757577645
+latest,HalfCheetah-v2,baseline,1,100000,-22.11552442978857,5.045590872756106
+latest,HalfCheetah-v2,baseline,2,10000,-0.657063583496863,0.5460704533486934
+latest,HalfCheetah-v2,baseline,2,20000,-0.6382580331247274,0.622454440723593
+latest,HalfCheetah-v2,baseline,2,30000,-0.7999300351402862,0.772691121898452
+latest,HalfCheetah-v2,baseline,2,40000,-0.859661424910206,0.8555558222621025
+latest,HalfCheetah-v2,baseline,2,50000,-1.3735032000510217,0.609453199370126
+latest,HalfCheetah-v2,baseline,2,60000,-5.2151207937288815,0.9376763110967838
+latest,HalfCheetah-v2,baseline,2,70000,-7.300943295125785,0.956592355633747
+latest,HalfCheetah-v2,baseline,2,80000,-15.221950962337104,0.7301083645185813
+latest,HalfCheetah-v2,baseline,2,90000,-12.015295468015596,2.935004235197902
+latest,HalfCheetah-v2,baseline,2,100000,-0.8805429171635251,11.277078237822808
+latest,HalfCheetah-v2,baseline,3,10000,-0.34346720247876916,0.7267607268181852
+latest,HalfCheetah-v2,baseline,3,20000,-0.6919279931394355,0.6474976790147148
+latest,HalfCheetah-v2,baseline,3,30000,-1.3247582529088586,0.6518405753442071
+latest,HalfCheetah-v2,baseline,3,40000,0.8661785946519011,1.3988407672212158
+latest,HalfCheetah-v2,baseline,3,50000,-1.4177179656494714,1.4428851624827526
+latest,HalfCheetah-v2,baseline,3,60000,-3.5033431634533003,2.0676255200808784
+latest,HalfCheetah-v2,baseline,3,70000,9.77900899531168,5.16594233951921
+latest,HalfCheetah-v2,baseline,3,80000,9.75863397260284,15.095798217179444
+latest,HalfCheetah-v2,baseline,3,90000,-0.8166498623061464,16.086911183869752
+latest,HalfCheetah-v2,baseline,3,100000,-4.316507122889046,9.17656756375979
+latest,HalfCheetah-v2,baseline,4,10000,-0.2867851685712433,0.5175367291946932
+latest,HalfCheetah-v2,baseline,4,20000,-0.9584889159947629,0.7102998462588237
+latest,HalfCheetah-v2,baseline,4,30000,-1.6339666168688616,0.56023698766937
+latest,HalfCheetah-v2,baseline,4,40000,-3.960190458050827,0.7673121675916948
+latest,HalfCheetah-v2,baseline,4,50000,-6.978674768834584,0.7946579094214004
+latest,HalfCheetah-v2,baseline,4,60000,-4.426979943871987,0.618979111830657
+latest,HalfCheetah-v2,baseline,4,70000,-19.10850539832659,1.1043100082418875
+latest,HalfCheetah-v2,baseline,4,80000,-21.644576188599537,8.230980206132967
+latest,HalfCheetah-v2,baseline,4,90000,14.71732297866799,10.023515838030596
+latest,HalfCheetah-v2,baseline,4,100000,-3.7354445658980864,6.663986546722501
+latest,HalfCheetah-v2,compile,0,10000,-0.5785279971242308,0.8109510781510174
+latest,HalfCheetah-v2,compile,0,20000,-0.7833534856184446,0.4742202708237086
+latest,HalfCheetah-v2,compile,0,30000,-1.0378181885315683,0.707034177134815
+latest,HalfCheetah-v2,compile,0,40000,-1.861945595985762,1.147987004783803
+latest,HalfCheetah-v2,compile,0,50000,-1.3413722511649393,1.6471580831208146
+latest,HalfCheetah-v2,compile,0,60000,-1.2175459292797388,3.0618239648902037
+latest,HalfCheetah-v2,compile,0,70000,-2.7010890147256816,8.238522798669598
+latest,HalfCheetah-v2,compile,0,80000,-3.301021588055314,8.499583878486032
+latest,HalfCheetah-v2,compile,0,90000,28.193472652968886,34.86794348599482
+latest,HalfCheetah-v2,compile,0,100000,51.08320651894219,39.25094330190957
+latest,HalfCheetah-v2,compile,1,10000,-0.9481063917355055,0.7364170422549241
+latest,HalfCheetah-v2,compile,1,20000,-0.5487282857533228,0.8485872326549996
+latest,HalfCheetah-v2,compile,1,30000,-1.5229935027590555,0.8391704591017874
+latest,HalfCheetah-v2,compile,1,40000,1.9511955396321905,0.8663160278357628
+latest,HalfCheetah-v2,compile,1,50000,-4.970461538621862,1.2089909063996076
+latest,HalfCheetah-v2,compile,1,60000,-2.809956056489405,2.5024293596884
+latest,HalfCheetah-v2,compile,1,70000,11.915115017433802,7.574057913274679
+latest,HalfCheetah-v2,compile,1,80000,76.38444736740044,36.084968075378626
+latest,HalfCheetah-v2,compile,1,90000,33.17345212019016,4.075930175807683
+latest,HalfCheetah-v2,compile,1,100000,25.91435030956837,3.7997607219640916
+latest,HalfCheetah-v2,compile,2,10000,-0.6570637734631583,0.5460703474616062
+latest,HalfCheetah-v2,compile,2,20000,-1.3552163124230288,0.5936763387665649
+latest,HalfCheetah-v2,compile,2,30000,-3.961876667779965,0.684573066538916
+latest,HalfCheetah-v2,compile,2,40000,0.6746964611036661,1.0958319766227482
+latest,HalfCheetah-v2,compile,2,50000,6.210185149919111,0.8889401953792427
+latest,HalfCheetah-v2,compile,2,60000,3.4724431580664983,1.386689026144672
+latest,HalfCheetah-v2,compile,2,70000,37.7182879059273,11.86257696103018
+latest,HalfCheetah-v2,compile,2,80000,14.536970759276864,26.579468679155333
+latest,HalfCheetah-v2,compile,2,90000,-2.683207220640994,30.626042072325816
+latest,HalfCheetah-v2,compile,2,100000,-8.372955475655916,5.614786751756179
+latest,HalfCheetah-v2,compile,3,10000,-0.3434670325287595,0.7267606970831127
+latest,HalfCheetah-v2,compile,3,20000,-0.9040421264844042,0.655959052614375
+latest,HalfCheetah-v2,compile,3,30000,-1.7809356420304259,0.6885980340526963
+latest,HalfCheetah-v2,compile,3,40000,-1.4379942855975718,1.1426075194922585
+latest,HalfCheetah-v2,compile,3,50000,-0.8769063736619639,3.095253095345173
+latest,HalfCheetah-v2,compile,3,60000,-2.1626477713429284,2.827144592322458
+latest,HalfCheetah-v2,compile,3,70000,-2.7914999313656623,9.149405686520213
+latest,HalfCheetah-v2,compile,3,80000,-7.0226157336279496,9.391761736664913
+latest,HalfCheetah-v2,compile,3,90000,-22.118599952528278,17.438905703471736
+latest,HalfCheetah-v2,compile,3,100000,-13.93126345225098,23.284311968709797
+latest,HalfCheetah-v2,compile,4,10000,-0.28678534912927856,0.5175366480119103
+latest,HalfCheetah-v2,compile,4,20000,-0.9786260822407297,0.7625797611911576
+latest,HalfCheetah-v2,compile,4,30000,-2.7121769777102234,0.5820982359982886
+latest,HalfCheetah-v2,compile,4,40000,-6.519728886731693,0.9115804521178399
+latest,HalfCheetah-v2,compile,4,50000,-9.341720026868053,0.987851511076321
+latest,HalfCheetah-v2,compile,4,60000,3.7256630992812214,1.1856782155617374
+latest,HalfCheetah-v2,compile,4,70000,20.517863911754663,17.02279449816961
+latest,HalfCheetah-v2,compile,4,80000,36.84650851817869,32.15806207949851
+latest,HalfCheetah-v2,compile,4,90000,45.09036025058789,7.54680765245155
+latest,HalfCheetah-v2,compile,4,100000,-8.22599926745855,27.92070088226467
+latest,HalfCheetah-v2,cuda-graph,0,10000,-0.5785277856765133,0.8109512489122055
+latest,HalfCheetah-v2,cuda-graph,0,20000,-0.6180994159825941,0.5161394342726678
+latest,HalfCheetah-v2,cuda-graph,0,30000,-1.6782939821570584,0.66993111685861
+latest,HalfCheetah-v2,cuda-graph,0,40000,-5.467601879809351,1.1196456025024555
+latest,HalfCheetah-v2,cuda-graph,0,50000,-3.1744200213583738,5.065400272073523
+latest,HalfCheetah-v2,cuda-graph,0,60000,-5.329438487336446,8.444995478590647
+latest,HalfCheetah-v2,cuda-graph,0,70000,-2.5246313443046517,8.53137371503904
+latest,HalfCheetah-v2,cuda-graph,0,80000,-7.712383818086377,7.161237118758877
+latest,HalfCheetah-v2,cuda-graph,0,90000,-12.33107650325405,9.066624067182813
+latest,HalfCheetah-v2,cuda-graph,0,100000,-12.685389241482888,8.936820560684508
+latest,HalfCheetah-v2,cuda-graph,1,10000,-0.948106512313827,0.7364170089558806
+latest,HalfCheetah-v2,cuda-graph,1,20000,-0.5015030263715187,0.7649190439677525
+latest,HalfCheetah-v2,cuda-graph,1,30000,-2.1990934296802527,0.9905921800592177
+latest,HalfCheetah-v2,cuda-graph,1,40000,-2.256948516078869,1.003986613174114
+latest,HalfCheetah-v2,cuda-graph,1,50000,-4.9339645247421124,0.7617901952488303
+latest,HalfCheetah-v2,cuda-graph,1,60000,-7.631798901757892,1.1911124395162058
+latest,HalfCheetah-v2,cuda-graph,1,70000,-13.06810271088285,4.2957597902362314
+latest,HalfCheetah-v2,cuda-graph,1,80000,58.98193281046889,21.01799685160701
+latest,HalfCheetah-v2,cuda-graph,1,90000,-24.79996218033053,4.641240757577645
+latest,HalfCheetah-v2,cuda-graph,1,100000,-22.11552442978857,5.045590872756106
+latest,HalfCheetah-v2,cuda-graph,2,10000,-0.657063583496863,0.5460704533486934
+latest,HalfCheetah-v2,cuda-graph,2,20000,-0.6382580331247274,0.622454440723593
+latest,HalfCheetah-v2,cuda-graph,2,30000,-0.7999300351402862,0.772691121898452
+latest,HalfCheetah-v2,cuda-graph,2,40000,-0.859661424910206,0.8555558222621025
+latest,HalfCheetah-v2,cuda-graph,2,50000,-1.3735032000510217,0.609453199370126
+latest,HalfCheetah-v2,cuda-graph,2,60000,-5.2151207937288815,0.9376763110967838
+latest,HalfCheetah-v2,cuda-graph,2,70000,-7.300943295125785,0.956592355633747
+latest,HalfCheetah-v2,cuda-graph,2,80000,-15.221950962337104,0.7301083645185813
+latest,HalfCheetah-v2,cuda-graph,2,90000,-12.015295468015596,2.935004235197902
+latest,HalfCheetah-v2,cuda-graph,2,100000,-0.8805429171635251,11.277078237822808
+latest,HalfCheetah-v2,cuda-graph,3,10000,-0.34346720247876916,0.7267607268181852
+latest,HalfCheetah-v2,cuda-graph,3,20000,-0.6919279931394355,0.6474976790147148
+latest,HalfCheetah-v2,cuda-graph,3,30000,-1.3247582529088586,0.6518405753442071
+latest,HalfCheetah-v2,cuda-graph,3,40000,0.8661785946519011,1.3988407672212158
+latest,HalfCheetah-v2,cuda-graph,3,50000,-1.4177179656494714,1.4428851624827526
+latest,HalfCheetah-v2,cuda-graph,3,60000,-3.5033431634533003,2.0676255200808784
+latest,HalfCheetah-v2,cuda-graph,3,70000,9.77900899531168,5.16594233951921
+latest,HalfCheetah-v2,cuda-graph,3,80000,9.75863397260284,15.095798217179444
+latest,HalfCheetah-v2,cuda-graph,3,90000,-0.8166498623061464,16.086911183869752
+latest,HalfCheetah-v2,cuda-graph,3,100000,-4.316507122889046,9.17656756375979
+latest,HalfCheetah-v2,cuda-graph,4,10000,-0.2867851685712433,0.5175367291946932
+latest,HalfCheetah-v2,cuda-graph,4,20000,-0.9584889159947629,0.7102998462588237
+latest,HalfCheetah-v2,cuda-graph,4,30000,-1.6339666168688616,0.56023698766937
+latest,HalfCheetah-v2,cuda-graph,4,40000,-3.960190458050827,0.7673121675916948
+latest,HalfCheetah-v2,cuda-graph,4,50000,-6.978674768834584,0.7946579094214004
+latest,HalfCheetah-v2,cuda-graph,4,60000,-4.426979943871987,0.618979111830657
+latest,HalfCheetah-v2,cuda-graph,4,70000,-19.10850539832659,1.1043100082418875
+latest,HalfCheetah-v2,cuda-graph,4,80000,-21.644576188599537,8.230980206132967
+latest,HalfCheetah-v2,cuda-graph,4,90000,14.71732297866799,10.023515838030596
+latest,HalfCheetah-v2,cuda-graph,4,100000,-3.7354445658980864,6.663986546722501
+recon,HalfCheetah-v2,guarded,0,10000,-0.5785277856765133,0.8109512489122055
+recon,HalfCheetah-v2,guarded,0,20000,-0.6180994159825941,0.5161394342726678
+recon,HalfCheetah-v2,guarded,0,30000,-1.6782939821570584,0.66993111685861
+recon,HalfCheetah-v2,guarded,0,40000,-5.467601879809351,1.1196456025024555
+recon,HalfCheetah-v2,guarded,0,50000,-3.1744200213583738,5.065400272073523
+recon,HalfCheetah-v2,guarded,0,60000,-5.329438487336446,8.444995478590647
+recon,HalfCheetah-v2,guarded,0,70000,-2.5246313443046517,8.53137371503904
+recon,HalfCheetah-v2,guarded,0,80000,-7.710492102857674,7.167456615614447
+recon,HalfCheetah-v2,guarded,0,90000,-7.565294114307693,5.517765891707714
+recon,HalfCheetah-v2,guarded,0,100000,-7.570078353973329,7.15568426716904
+recon,HalfCheetah-v2,guarded,1,10000,-0.948106512313827,0.7364170089558806
+recon,HalfCheetah-v2,guarded,1,20000,-0.5015030263715187,0.7649190439677525
+recon,HalfCheetah-v2,guarded,1,30000,-2.1990934296802527,0.9905921800592177
+recon,HalfCheetah-v2,guarded,1,40000,-2.256948516078869,1.003986613174114
+recon,HalfCheetah-v2,guarded,1,50000,-4.9339645247421124,0.7617901952488303
+recon,HalfCheetah-v2,guarded,1,60000,-7.631798901757892,1.1911124395162058
+recon,HalfCheetah-v2,guarded,1,70000,-13.06810271088285,4.2957597902362314
+recon,HalfCheetah-v2,guarded,1,80000,58.98193281046889,21.01799685160701
+recon,HalfCheetah-v2,guarded,1,90000,-24.79996218033053,4.641240757577645
+recon,HalfCheetah-v2,guarded,1,100000,-22.11552442978857,5.045590872756106
+recon,HalfCheetah-v2,guarded,2,10000,-0.657063583496863,0.5460704533486934
+recon,HalfCheetah-v2,guarded,2,20000,-0.6382580331247274,0.622454440723593
+recon,HalfCheetah-v2,guarded,2,30000,-0.7999300351402862,0.772691121898452
+recon,HalfCheetah-v2,guarded,2,40000,-0.859661424910206,0.8555558222621025
+recon,HalfCheetah-v2,guarded,2,50000,-1.3735032000510217,0.609453199370126
+recon,HalfCheetah-v2,guarded,2,60000,-5.2151207937288815,0.9376763110967838
+recon,HalfCheetah-v2,guarded,2,70000,-7.300943295125785,0.956592355633747
+recon,HalfCheetah-v2,guarded,2,80000,-15.221950962337104,0.7301083645185813
+recon,HalfCheetah-v2,guarded,2,90000,-12.015295468015596,2.935004235197902
+recon,HalfCheetah-v2,guarded,2,100000,-0.8805429171635251,11.277078237822808
+recon,HalfCheetah-v2,guarded,3,10000,-0.34346720247876916,0.7267607268181852
+recon,HalfCheetah-v2,guarded,3,20000,-0.6919279931394355,0.6474976790147148
+recon,HalfCheetah-v2,guarded,3,30000,-1.3247582529088586,0.6518405753442071
+recon,HalfCheetah-v2,guarded,3,40000,0.8661785946519011,1.3988407672212158
+recon,HalfCheetah-v2,guarded,3,50000,-1.4177179656494714,1.4428851624827526
+recon,HalfCheetah-v2,guarded,3,60000,-3.5033431634533003,2.0676255200808784
+recon,HalfCheetah-v2,guarded,3,70000,9.77900899531168,5.16594233951921
+recon,HalfCheetah-v2,guarded,3,80000,9.75863397260284,15.095798217179444
+recon,HalfCheetah-v2,guarded,3,90000,-0.8166498623061464,16.086911183869752
+recon,HalfCheetah-v2,guarded,3,100000,-4.316507122889046,9.17656756375979
+recon,HalfCheetah-v2,guarded,4,10000,-0.2867851685712433,0.5175367291946932
+recon,HalfCheetah-v2,guarded,4,20000,-0.9584889159947629,0.7102998462588237
+recon,HalfCheetah-v2,guarded,4,30000,-1.6339666168688616,0.56023698766937
+recon,HalfCheetah-v2,guarded,4,40000,-3.960190458050827,0.7673121675916948
+recon,HalfCheetah-v2,guarded,4,50000,-6.978674768834584,0.7946579094214004
+recon,HalfCheetah-v2,guarded,4,60000,-4.426979943871987,0.618979111830657
+recon,HalfCheetah-v2,guarded,4,70000,-19.10850539832659,1.1043100082418875
+recon,HalfCheetah-v2,guarded,4,80000,-21.644576188599537,8.230980206132967
+recon,HalfCheetah-v2,guarded,4,90000,14.71732297866799,10.023515838030596
+recon,HalfCheetah-v2,guarded,4,100000,-3.7354445658980864,6.663986546722501
+recon,HalfCheetah-v2,forced,0,10000,-0.5785277856765133,0.8109512489122055
+recon,HalfCheetah-v2,forced,0,20000,-0.6180994159825941,0.5161394342726678
+recon,HalfCheetah-v2,forced,0,30000,-1.6782939821570584,0.66993111685861
+recon,HalfCheetah-v2,forced,0,40000,-5.467601879809351,1.1196456025024555
+recon,HalfCheetah-v2,forced,0,50000,-3.1744200213583738,5.065400272073523
+recon,HalfCheetah-v2,forced,0,60000,-5.329438487336446,8.444995478590647
+recon,HalfCheetah-v2,forced,0,70000,-2.5246313443046517,8.53137371503904
+recon,HalfCheetah-v2,forced,0,80000,-7.712383818086377,7.161237118758877
+recon,HalfCheetah-v2,forced,0,90000,-12.33107650325405,9.066624067182813
+recon,HalfCheetah-v2,forced,0,100000,-12.685389241482888,8.936820560684508
+recon,HalfCheetah-v2,forced,1,10000,-0.948106512313827,0.7364170089558806
+recon,HalfCheetah-v2,forced,1,20000,-0.5015030263715187,0.7649190439677525
+recon,HalfCheetah-v2,forced,1,30000,-2.1990934296802527,0.9905921800592177
+recon,HalfCheetah-v2,forced,1,40000,-2.256948516078869,1.003986613174114
+recon,HalfCheetah-v2,forced,1,50000,-4.9339645247421124,0.7617901952488303
+recon,HalfCheetah-v2,forced,1,60000,-7.631798901757892,1.1911124395162058
+recon,HalfCheetah-v2,forced,1,70000,-13.06810271088285,4.2957597902362314
+recon,HalfCheetah-v2,forced,1,80000,58.98193281046889,21.01799685160701
+recon,HalfCheetah-v2,forced,1,90000,-24.79996218033053,4.641240757577645
+recon,HalfCheetah-v2,forced,1,100000,-22.11552442978857,5.045590872756106
+recon,HalfCheetah-v2,forced,2,10000,-0.657063583496863,0.5460704533486934
+recon,HalfCheetah-v2,forced,2,20000,-0.6382580331247274,0.622454440723593
+recon,HalfCheetah-v2,forced,2,30000,-0.7999300351402862,0.772691121898452
+recon,HalfCheetah-v2,forced,2,40000,-0.859661424910206,0.8555558222621025
+recon,HalfCheetah-v2,forced,2,50000,-1.3735032000510217,0.609453199370126
+recon,HalfCheetah-v2,forced,2,60000,-5.2151207937288815,0.9376763110967838
+recon,HalfCheetah-v2,forced,2,70000,-7.300943295125785,0.956592355633747
+recon,HalfCheetah-v2,forced,2,80000,-15.221950962337104,0.7301083645185813
+recon,HalfCheetah-v2,forced,2,90000,-12.015295468015596,2.935004235197902
+recon,HalfCheetah-v2,forced,2,100000,-0.8805429171635251,11.277078237822808
+recon,HalfCheetah-v2,forced,3,10000,-0.34346720247876916,0.7267607268181852
+recon,HalfCheetah-v2,forced,3,20000,-0.6919279931394355,0.6474976790147148
+recon,HalfCheetah-v2,forced,3,30000,-1.3247582529088586,0.6518405753442071
+recon,HalfCheetah-v2,forced,3,40000,0.8661785946519011,1.3988407672212158
+recon,HalfCheetah-v2,forced,3,50000,-1.4177179656494714,1.4428851624827526
+recon,HalfCheetah-v2,forced,3,60000,-3.5033431634533003,2.0676255200808784
+recon,HalfCheetah-v2,forced,3,70000,9.77900899531168,5.16594233951921
+recon,HalfCheetah-v2,forced,3,80000,9.75863397260284,15.095798217179444
+recon,HalfCheetah-v2,forced,3,90000,-0.8166498623061464,16.086911183869752
+recon,HalfCheetah-v2,forced,3,100000,-4.316507122889046,9.17656756375979
+recon,HalfCheetah-v2,forced,4,10000,-0.2867851685712433,0.5175367291946932
+recon,HalfCheetah-v2,forced,4,20000,-0.9584889159947629,0.7102998462588237
+recon,HalfCheetah-v2,forced,4,30000,-1.6339666168688616,0.56023698766937
+recon,HalfCheetah-v2,forced,4,40000,-3.960190458050827,0.7673121675916948
+recon,HalfCheetah-v2,forced,4,50000,-6.978674768834584,0.7946579094214004
+recon,HalfCheetah-v2,forced,4,60000,-4.426979943871987,0.618979111830657
+recon,HalfCheetah-v2,forced,4,70000,-19.10850539832659,1.1043100082418875
+recon,HalfCheetah-v2,forced,4,80000,-21.644576188599537,8.230980206132967
+recon,HalfCheetah-v2,forced,4,90000,14.71732297866799,10.023515838030596
+recon,HalfCheetah-v2,forced,4,100000,-3.7354445658980864,6.663986546722501

@@ -1,0 +1,510 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "config": {
+    "environment": "BSuite Catch",
+    "seeds": [
+      3
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "resolved_environment": "bsuite/catch",
+  "setup": {
+    "mode": "compile",
+    "compile_first_call_seconds_inclusive": 9.948287472128868,
+    "compile_first_call_count": 20,
+    "capture_seconds": 0.0,
+    "compiled_paths": [
+      "ppo.actor_mlp",
+      "ppo.critic_mlp",
+      "ppo.action_head",
+      "ppo.value_head",
+      "controller.trunk",
+      "controller.action_head",
+      "controller.value_head",
+      "controller.manual_lstm_cell"
+    ],
+    "captured_paths": []
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 3,
+    "wall_clock_time": 273.5230417996645,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 271.9923349618912,
+    "total_lifecycle_wall_clock_time": 273.5230417996645,
+    "final_return": 1.0,
+    "final_return_std": 0.0,
+    "discrete_mi_bits": 1.4355205042826664,
+    "timing": {
+      "base_agent_training_time": 263.53573390841484,
+      "meta_learner_forward_time": 1.7514689415693283,
+      "meta_learner_backward_time": 5.053030222654343,
+      "hyperparameter_update_time": 0.002133786678314209,
+      "evaluation_time": 1.6436317414045334,
+      "logging_time": 7.568299770355225e-05
+    },
+    "stability": {
+      "fallback_count": 0,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 0.2,
+          "std_return": 0.9797958971132713,
+          "episode_returns": [
+            1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            1.0,
+            -1.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": -0.1,
+          "std_return": 0.99498743710662,
+          "episode_returns": [
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        -0.6,
+        -0.6,
+        -0.8,
+        0.2,
+        0.2,
+        0.8,
+        1.0,
+        1.0,
+        0.8,
+        1.0
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            0.011630591005086899,
+            -0.001861356315203011,
+            -0.003561766119673848
+          ],
+          [
+            0.011501741595566273,
+            -0.0019123698584735394,
+            -0.003639873117208481
+          ],
+          [
+            0.011606850661337376,
+            -0.00195028237067163,
+            -0.003763651940971613
+          ],
+          [
+            0.012049096636474133,
+            -0.001955726882442832,
+            -0.0038706311024725437
+          ],
+          [
+            -0.008105134591460228,
+            -0.0019289779011160135,
+            -0.005056434776633978
+          ],
+          [
+            -0.004277255851775408,
+            -0.0018544221529737115,
+            -0.005107865668833256
+          ],
+          [
+            0.0066824001260101795,
+            -0.0016796317650005221,
+            -0.004496704787015915
+          ],
+          [
+            0.013555721379816532,
+            -0.0015805206494405866,
+            -0.004101036116480827
+          ],
+          [
+            -0.008866646327078342,
+            -0.001542488345876336,
+            -0.005593601148575544
+          ]
+        ],
+        "reward_deltas": [
+          0.0,
+          -0.20000000000000007,
+          1.0,
+          0.0,
+          0.6000000000000001,
+          0.19999999999999996,
+          0.0,
+          -0.19999999999999996,
+          0.19999999999999996
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.4355205042826664,
+        "knn_mi_k": 5,
+        "knn_mi_bits": 0.02777777777777768,
+        "spearman_rho": -0.314964916380737,
+        "information_throughput_mbits_per_s": 5.277797642657089
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 170.46370190382004,
+        "ppo_update_time": 93.02178764343262,
+        "policy_parameter_norm_before_training": 15.0996675491333,
+        "policy_parameter_norm_after_training": 19.359548568725586,
+        "value_parameter_norm_before_training": 15.0996675491333,
+        "value_parameter_norm_after_training": 16.562068939208984
+      }
+    }
+  },
+  "dynamo_counters": {
+    "frames": {
+      "total": 20,
+      "ok": 20
+    },
+    "inline_call": {},
+    "stats": {
+      "calls_captured": 78,
+      "unique_graphs": 20
+    },
+    "inductor": {
+      "pattern_matcher_count": 32,
+      "pattern_matcher_nodes": 36
+    },
+    "aot_autograd": {
+      "total": 20,
+      "ok": 20
+    }
+  }
+}

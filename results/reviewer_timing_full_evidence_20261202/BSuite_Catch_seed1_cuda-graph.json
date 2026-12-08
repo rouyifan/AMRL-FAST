@@ -1,0 +1,590 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "config": {
+    "environment": "BSuite Catch",
+    "seeds": [
+      1
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "resolved_environment": "bsuite/catch",
+  "setup": {
+    "mode": "cuda-graph",
+    "compile_first_call_seconds_inclusive": 0.0,
+    "compile_first_call_count": 0,
+    "capture_seconds": 0.21294662356376648,
+    "compiled_paths": [],
+    "captured_paths": [
+      "ppo.no_grad_policy_body_batch1"
+    ],
+    "initialization_including_capture_seconds": 0.27274052798748016,
+    "first_calls": [],
+    "ppo_training_chunks": [
+      {
+        "seconds": 19.625276669859886,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.960246339440346,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.879417911171913,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.904806330800056,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.937882885336876,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.86116336286068,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.517008736729622,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.70937256515026,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.745820209383965,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 18.92716307938099,
+        "first_signature_calls": 0
+      }
+    ],
+    "evaluations": [
+      {
+        "seconds": 0.06645706295967102,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06431153416633606,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.0645858645439148,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06509235501289368,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06492863595485687,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06298789381980896,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06370280683040619,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06386426091194153,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06354354321956635,
+        "first_signature_calls": 0
+      },
+      {
+        "seconds": 0.06482471525669098,
+        "first_signature_calls": 0
+      }
+    ],
+    "inductor_cache_dir": "/root/autodl-tmp/reviewer_timing_full_20261202/cache/BSuite_Catch_seed1_cuda-graph_inductor",
+    "triton_cache_dir": "/root/autodl-tmp/reviewer_timing_full_20261202/cache/BSuite_Catch_seed1_cuda-graph_triton",
+    "train_and_controller_excluding_evaluation_seconds": 189.21824780106544,
+    "measurement_notes": [
+      "Initialization includes graph capture; do not add these nested timings.",
+      "First-signature latency includes execution and cache lookup; it is not pure compilation cost.",
+      "Evaluation is nested in training_evaluation_wall_clock_time; the remainder includes orchestration.",
+      "PPO chunks with no first signature call are not proof that the entire training run is steady state.",
+      "CUDA synchronization and audit instrumentation alter runtime; compare only runs with matching instrumentation."
+    ],
+    "graph_dispatch_count": 101800,
+    "graph_fallback_count": 0,
+    "graph_fallback_reasons": {}
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 1,
+    "wall_clock_time": 190.59701050817966,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 189.86328315734863,
+    "total_lifecycle_wall_clock_time": 190.59701050817966,
+    "final_return": 1.0,
+    "final_return_std": 0.0,
+    "discrete_mi_bits": 1.0860486123130382,
+    "timing": {
+      "base_agent_training_time": 189.06909258663654,
+      "meta_learner_forward_time": 0.027100905776023865,
+      "meta_learner_backward_time": 0.11119596660137177,
+      "hyperparameter_update_time": 0.0047260671854019165,
+      "evaluation_time": 0.6450353562831879,
+      "logging_time": 6.090104579925537e-05
+    },
+    "stability": {
+      "fallback_count": 0,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": {
+        "backend": "AMRL-Fast-Rebuilt-Kernel/cuda-graph-policy-body",
+        "dispatch_count": 101800,
+        "fallback_count": 0,
+        "nan_inf_count": 0,
+        "fallback_reasons": {}
+      }
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 0.1,
+          "std_return": 0.9949874371066201,
+          "episode_returns": [
+            -1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 0.7,
+          "std_return": 0.714142842854285,
+          "episode_returns": [
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 0.7,
+          "std_return": 0.714142842854285,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            -1.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        -1.0,
+        -0.6,
+        -0.6,
+        0.4,
+        -0.2,
+        0.0,
+        0.4,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            0.011747433803975582,
+            -0.0010543474927544594,
+            -4.933968375553377e-05
+          ],
+          [
+            0.010893793776631355,
+            -0.0010968638816848397,
+            -4.161669858149253e-05
+          ],
+          [
+            0.010393338277935982,
+            -0.001133875222876668,
+            -1.55197467393009e-05
+          ],
+          [
+            0.010076542384922504,
+            -0.0011856694472953677,
+            7.880165503593162e-05
+          ],
+          [
+            -0.0032791474368423223,
+            -0.0012345463037490845,
+            -0.0005895479116588831
+          ],
+          [
+            -0.014890826307237148,
+            -0.0015083721373230219,
+            -0.0006848022458143532
+          ],
+          [
+            -0.020543400198221207,
+            -0.0017122304998338223,
+            -0.0004449638945516199
+          ],
+          [
+            -0.0071266451850533485,
+            -0.0014871580060571432,
+            -0.0006534074782393873
+          ],
+          [
+            0.01039560791105032,
+            -0.0007691290229558945,
+            -0.0009740421664901078
+          ]
+        ],
+        "reward_deltas": [
+          0.4,
+          0.0,
+          1.0,
+          -0.6000000000000001,
+          0.2,
+          0.4,
+          0.6,
+          0.0,
+          0.0
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.0860486123130382,
+        "knn_mi_k": 5,
+        "knn_mi_bits": 0.0,
+        "spearman_rho": 0.4681910919173118,
+        "information_throughput_mbits_per_s": 5.720161340584101
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 121.36804290115833,
+        "ppo_update_time": 67.64068257808685,
+        "policy_parameter_norm_before_training": 15.099668502807617,
+        "policy_parameter_norm_after_training": 20.075563430786133,
+        "value_parameter_norm_before_training": 15.099668502807617,
+        "value_parameter_norm_after_training": 16.818023681640625
+      }
+    }
+  },
+  "dynamo_counters": {}
+}

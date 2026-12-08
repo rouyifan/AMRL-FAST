@@ -1,0 +1,580 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "label": "reconstructed forced",
+  "factor": "AT-C01",
+  "resolved_environment": "bsuite/memory_len",
+  "config": {
+    "environment": "BSuite Memory",
+    "seeds": [
+      1
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "admission": {
+    "checks": [
+      {
+        "seed": 1201,
+        "output": {
+          "relative_l2": 2.086449626403919e-07,
+          "max_abs": 1.33514404296875e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 0.9999998807907104,
+          "finite": true
+        }
+      },
+      {
+        "seed": 1202,
+        "output": {
+          "relative_l2": 2.1866092936306813e-07,
+          "max_abs": 1.430511474609375e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 0.9999998807907104,
+          "finite": true
+        }
+      },
+      {
+        "seed": 1203,
+        "output": {
+          "relative_l2": 1.9130324346861016e-07,
+          "max_abs": 1.1444091796875e-05,
+          "correlation": 1.0,
+          "finite": true
+        },
+        "gradient": {
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "correlation": 1.0,
+          "finite": true
+        }
+      }
+    ],
+    "fidelity_pass": true,
+    "baseline_fwd_bwd": {
+      "median_us": 185.54879426956177,
+      "raw_us": [
+        175.1871943473816,
+        189.90399837493896,
+        185.54879426956177,
+        165.07840156555176,
+        189.51679468154907
+      ]
+    },
+    "candidate_fwd_bwd": {
+      "median_us": 377.14879512786865,
+      "raw_us": [
+        381.3375949859619,
+        374.16958808898926,
+        385.7503890991211,
+        377.14879512786865,
+        372.36480712890625
+      ]
+    },
+    "speedup": 0.4919776933309657,
+    "minimum_speedup": 1.02,
+    "admitted": true,
+    "limitations": "synthetic one-shape screen; analytic standard-matmul backward; not original Guard",
+    "admitted_fidelity_and_speed": false,
+    "policy": "fidelity-only"
+  },
+  "calibration_seconds": 3.1189961284399033,
+  "training_and_evaluation_seconds": 209.06416818499565,
+  "lifecycle_seconds_including_calibration": 212.2269335538149,
+  "gate_path": {
+    "total_calls": 42,
+    "candidate_calls": 42,
+    "standard_calls": 0,
+    "guarded_fallback_calls": 0,
+    "violations": 0,
+    "nonfinite": 0,
+    "max_abs_error": 2.9802322387695312e-08,
+    "max_relative_l2_error": 2.1221651991254475e-07,
+    "mode": "forced",
+    "admitted": true,
+    "active_at_end": true,
+    "guard_active_at_end": null,
+    "relative_limit": 0.005,
+    "absolute_limit": 0.1,
+    "violation_rate_among_candidate_calls": 0.0
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 1,
+    "wall_clock_time": 209.06416818499565,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 208.6783096343279,
+    "total_lifecycle_wall_clock_time": 209.06416818499565,
+    "final_return": 1.0,
+    "final_return_std": 0.0,
+    "discrete_mi_bits": 0.473851389610045,
+    "timing": {
+      "base_agent_training_time": 208.1972330957651,
+      "meta_learner_forward_time": 0.04697081446647644,
+      "meta_learner_backward_time": 0.11789792776107788,
+      "hyperparameter_update_time": 0.002911284565925598,
+      "evaluation_time": 0.30601343512535095,
+      "logging_time": 9.725987911224365e-05
+    },
+    "stability": {
+      "fallback_count": 0,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 1.0,
+          "std_return": 0.0,
+          "episode_returns": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        -0.6,
+        0.0,
+        0.0,
+        0.8,
+        0.8,
+        0.8,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            -0.016834575682878494,
+            -0.0007072131847962737,
+            -0.002046696376055479
+          ],
+          [
+            -0.01742822304368019,
+            -0.0006332526681944728,
+            -0.0020904710981994867
+          ],
+          [
+            -0.017126955091953278,
+            -0.0005889049498364329,
+            -0.002158176153898239
+          ],
+          [
+            -0.014403796754777431,
+            -0.000622157531324774,
+            -0.0020660392474383116
+          ],
+          [
+            -0.03324226662516594,
+            -0.0006623207591474056,
+            -0.0023903874680399895
+          ],
+          [
+            -0.03849576413631439,
+            -0.0007244211155921221,
+            -0.0023146294988691807
+          ],
+          [
+            -0.03519158810377121,
+            -0.0008154406677931547,
+            -0.0017847884446382523
+          ],
+          [
+            -0.030599180608987808,
+            -0.000827402516733855,
+            -0.001390595338307321
+          ],
+          [
+            -0.02327178232371807,
+            -0.0007376194116659462,
+            -0.0022832395043224096
+          ]
+        ],
+        "reward_deltas": [
+          0.6,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.19999999999999996,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 0.473851389610045,
+        "knn_mi_k": 5,
+        "knn_mi_bits": -0.0023809523809523725,
+        "spearman_rho": -0.2079309840251016,
+        "information_throughput_mbits_per_s": 2.2707266051770616
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 143.5401750355959,
+        "ppo_update_time": 64.60413709282875,
+        "policy_parameter_norm_before_training": 11.575837135314941,
+        "policy_parameter_norm_after_training": 12.708844184875488,
+        "value_parameter_norm_before_training": 11.575837135314941,
+        "value_parameter_norm_after_training": 11.51673412322998
+      }
+    }
+  },
+  "notes": [
+    "Not the historical AT-v1/v2 or Guard; only hidden-to-hidden product is replaced.",
+    "All candidate calls execute a reference monitor; monitoring time is included.",
+    "Admission policy is explicitly recorded; fidelity-only admits slower candidates and cannot claim speed admission.",
+    "Forced ignores admission and never silently falls back.",
+    "Guarded failed-admission runs perform no candidate runtime monitoring.",
+    "Standard analytic backward; no factorized gradient implementation."
+  ]
+}

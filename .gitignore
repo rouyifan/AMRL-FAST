@@ -13,7 +13,8 @@ venv/
 env/
 
 # Experiment outputs (regenerated on the Linux server)
-results/
+!results/
+
 artifacts/at_rebuild/
 artifacts/preflight/
 artifacts/ppo_smoke/

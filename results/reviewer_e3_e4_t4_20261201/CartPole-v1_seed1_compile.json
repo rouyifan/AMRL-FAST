@@ -1,0 +1,510 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "config": {
+    "environment": "CartPole-v1",
+    "seeds": [
+      1
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "resolved_environment": "CartPole-v1",
+  "setup": {
+    "mode": "compile",
+    "compile_first_call_seconds_inclusive": 9.942455276846886,
+    "compile_first_call_count": 20,
+    "capture_seconds": 0.0,
+    "compiled_paths": [
+      "ppo.actor_mlp",
+      "ppo.critic_mlp",
+      "ppo.action_head",
+      "ppo.value_head",
+      "controller.trunk",
+      "controller.action_head",
+      "controller.value_head",
+      "controller.manual_lstm_cell"
+    ],
+    "captured_paths": []
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 1,
+    "wall_clock_time": 372.2719166427851,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 371.1336499005556,
+    "total_lifecycle_wall_clock_time": 372.2719166427851,
+    "final_return": 828.1,
+    "final_return_std": 228.2388880099095,
+    "discrete_mi_bits": 1.3627402784989338,
+    "timing": {
+      "base_agent_training_time": 252.67383643984795,
+      "meta_learner_forward_time": 1.8002036809921265,
+      "meta_learner_backward_time": 5.153503581881523,
+      "hyperparameter_update_time": 0.0026925206184387207,
+      "evaluation_time": 111.49723860621452,
+      "logging_time": 6.732344627380371e-05
+    },
+    "stability": {
+      "fallback_count": 0,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 389.15,
+          "std_return": 188.25787500128646,
+          "episode_returns": [
+            386.0,
+            303.0,
+            743.0,
+            301.0,
+            433.0,
+            306.0,
+            407.0,
+            122.0,
+            396.0,
+            341.0,
+            199.0,
+            304.0,
+            685.0,
+            850.0,
+            509.0,
+            365.0,
+            122.0,
+            498.0,
+            323.0,
+            190.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 361.2,
+          "std_return": 133.57642007480214,
+          "episode_returns": [
+            221.0,
+            435.0,
+            237.0,
+            330.0,
+            233.0,
+            572.0,
+            482.0,
+            618.0,
+            396.0,
+            265.0,
+            256.0,
+            653.0,
+            220.0,
+            245.0,
+            393.0,
+            249.0,
+            342.0,
+            466.0,
+            269.0,
+            342.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 439.75,
+          "std_return": 144.3942086788802,
+          "episode_returns": [
+            255.0,
+            250.0,
+            430.0,
+            430.0,
+            525.0,
+            547.0,
+            419.0,
+            423.0,
+            438.0,
+            245.0,
+            520.0,
+            361.0,
+            451.0,
+            879.0,
+            272.0,
+            345.0,
+            494.0,
+            373.0,
+            516.0,
+            622.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 542.4,
+          "std_return": 262.72331453451176,
+          "episode_returns": [
+            530.0,
+            495.0,
+            245.0,
+            361.0,
+            423.0,
+            378.0,
+            1000.0,
+            542.0,
+            315.0,
+            1000.0,
+            402.0,
+            295.0,
+            427.0,
+            426.0,
+            470.0,
+            907.0,
+            1000.0,
+            979.0,
+            273.0,
+            380.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 469.0,
+          "std_return": 180.47382081620592,
+          "episode_returns": [
+            421.0,
+            560.0,
+            496.0,
+            323.0,
+            504.0,
+            590.0,
+            291.0,
+            691.0,
+            387.0,
+            412.0,
+            355.0,
+            677.0,
+            995.0,
+            318.0,
+            293.0,
+            320.0,
+            284.0,
+            511.0,
+            659.0,
+            293.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 741.65,
+          "std_return": 225.60901466918384,
+          "episode_returns": [
+            1000.0,
+            414.0,
+            815.0,
+            379.0,
+            788.0,
+            746.0,
+            714.0,
+            861.0,
+            1000.0,
+            445.0,
+            380.0,
+            1000.0,
+            564.0,
+            774.0,
+            1000.0,
+            885.0,
+            407.0,
+            1000.0,
+            723.0,
+            938.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 831.85,
+          "std_return": 181.62551445212756,
+          "episode_returns": [
+            635.0,
+            974.0,
+            601.0,
+            914.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            636.0,
+            1000.0,
+            826.0,
+            658.0,
+            970.0,
+            680.0,
+            689.0,
+            450.0,
+            981.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            623.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 877.1,
+          "std_return": 207.10526309101854,
+          "episode_returns": [
+            1000.0,
+            438.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            998.0,
+            1000.0,
+            864.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            479.0,
+            888.0,
+            469.0,
+            907.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            499.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 950.55,
+          "std_return": 113.37260471560138,
+          "episode_returns": [
+            1000.0,
+            1000.0,
+            534.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            984.0,
+            840.0,
+            1000.0,
+            984.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            758.0,
+            946.0,
+            1000.0,
+            965.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 828.1,
+          "std_return": 228.2388880099095,
+          "episode_returns": [
+            746.0,
+            1000.0,
+            1000.0,
+            460.0,
+            485.0,
+            1000.0,
+            869.0,
+            890.0,
+            1000.0,
+            1000.0,
+            934.0,
+            1000.0,
+            908.0,
+            1000.0,
+            1000.0,
+            974.0,
+            453.0,
+            411.0,
+            1000.0,
+            432.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        18.8,
+        31.2,
+        94.6,
+        180.4,
+        267.8,
+        341.1,
+        386.6,
+        427.1,
+        687.5,
+        615.1
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            -0.027044441550970078,
+            -0.0010721359867602587,
+            0.000706066086422652
+          ],
+          [
+            -0.027562206611037254,
+            -0.0010283583542332053,
+            0.0006365568842738867
+          ],
+          [
+            -0.027672208845615387,
+            -0.0010293024824932218,
+            0.0006015232065692544
+          ],
+          [
+            -0.02709364891052246,
+            -0.0009964271448552608,
+            0.0005955247906967998
+          ],
+          [
+            -0.03335424140095711,
+            -0.0012854812666773796,
+            0.0007085166871547699
+          ],
+          [
+            -0.03621092066168785,
+            -0.0012298239162191749,
+            0.0008221649914048612
+          ],
+          [
+            -0.0386042445898056,
+            -0.0012500580633059144,
+            0.0008080500410869718
+          ],
+          [
+            -0.03980943560600281,
+            -0.0012893029488623142,
+            0.0007847683737054467
+          ],
+          [
+            -0.03987574949860573,
+            -0.0012429396156221628,
+            0.00011513092613313347
+          ]
+        ],
+        "reward_deltas": [
+          12.399999999999999,
+          63.39999999999999,
+          85.80000000000001,
+          87.4,
+          73.30000000000001,
+          45.5,
+          40.5,
+          260.4,
+          -72.39999999999998
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.3627402784989338,
+        "knn_mi_k": 5,
+        "knn_mi_bits": -0.20000000000000062,
+        "spearman_rho": -0.13333333333333333,
+        "information_throughput_mbits_per_s": 3.671831640337859
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 163.31390273571014,
+        "ppo_update_time": 89.31236512959003,
+        "policy_parameter_norm_before_training": 11.661903381347656,
+        "policy_parameter_norm_after_training": 13.720210075378418,
+        "value_parameter_norm_before_training": 11.661903381347656,
+        "value_parameter_norm_after_training": 20.831342697143555
+      }
+    }
+  },
+  "dynamo_counters": {
+    "frames": {
+      "total": 20,
+      "ok": 20
+    },
+    "inline_call": {},
+    "stats": {
+      "calls_captured": 78,
+      "unique_graphs": 20
+    },
+    "inductor": {
+      "pattern_matcher_count": 32,
+      "pattern_matcher_nodes": 36
+    },
+    "aot_autograd": {
+      "total": 20,
+      "ok": 20
+    }
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "development_only": true,
+  "paper_result_eligible": false,
+  "config": {
+    "environment": "CartPole-v1",
+    "seeds": [
+      1
+    ],
+    "total_timesteps": 100000,
+    "adaptation_interval": 10000,
+    "num_envs": 1,
+    "warmup_steps": 10000,
+    "transition_steps": 10000,
+    "checkpoint_interval": 10000,
+    "controller_start_after_steps": 0,
+    "controller_hidden_size": 256,
+    "controller_batched_replay": false,
+    "enable_rollout_backend": false,
+    "enable_foreach_adam": false,
+    "enable_fused_adam": false,
+    "evaluation_episodes": 20,
+    "device": "cuda",
+    "output_dir": "results",
+    "allow_version_fallback": false,
+    "development_only": true,
+    "fast_backend_name": "AMRL-Fast-Rebuilt-Kernel",
+    "require_optimized_backend": false
+  },
+  "resolved_environment": "CartPole-v1",
+  "setup": {
+    "mode": "baseline",
+    "compile_first_call_seconds_inclusive": 0.0,
+    "compile_first_call_count": 0,
+    "capture_seconds": 0.0,
+    "compiled_paths": [],
+    "captured_paths": []
+  },
+  "trial": {
+    "method": "amrl",
+    "seed": 1,
+    "wall_clock_time": 290.4801830649376,
+    "offline_kernel_calibration_admission_time": 0.0,
+    "calibration_time": 0.0,
+    "training_evaluation_wall_clock_time": 290.09218990802765,
+    "total_lifecycle_wall_clock_time": 290.4801830649376,
+    "final_return": 840.25,
+    "final_return_std": 229.76789919394744,
+    "discrete_mi_bits": 1.584962500721156,
+    "timing": {
+      "base_agent_training_time": 205.93030843138695,
+      "meta_learner_forward_time": 0.027795150876045227,
+      "meta_learner_backward_time": 0.08851766586303711,
+      "hyperparameter_update_time": 0.0025254786014556885,
+      "evaluation_time": 84.0367842912674,
+      "logging_time": 0.00010053813457489014
+    },
+    "stability": {
+      "fallback_count": 1,
+      "eligible_dispatch_count": 0,
+      "nan_inf_count": 0,
+      "fallback_ratio": 0.0
+    },
+    "backend": {
+      "available": true,
+      "admitted": false,
+      "backend_name": "AMRL-Fast-Rebuilt-Kernel",
+      "implementation": null,
+      "candidate_results": null,
+      "output_correlation": null,
+      "gradient_correlation": null,
+      "relative_l2_error": null,
+      "max_absolute_error": null,
+      "gradient_relative_l2_error": null,
+      "output_finite": null,
+      "gradient_finite": null,
+      "baseline_forward_us": null,
+      "optimized_forward_us": null,
+      "baseline_backward_us": null,
+      "optimized_backward_us": null,
+      "baseline_forward_backward_us": null,
+      "optimized_forward_backward_us": null,
+      "measured_speedup": null,
+      "reason": "Not calibrated.",
+      "observed_training_shape": {
+        "input_shape": [
+          1,
+          5
+        ],
+        "hidden_shape": [
+          1,
+          256
+        ],
+        "cell_shape": [
+          1,
+          256
+        ],
+        "weight_ih_shape": [
+          1024,
+          5
+        ],
+        "weight_hh_shape": [
+          1024,
+          256
+        ],
+        "dtype": "float32",
+        "device": "cuda:0",
+        "batch_size": 1,
+        "forward_calls": 42,
+        "backward_calls": 8
+      },
+      "base_agent_rollout": null,
+      "base_agent_rollout_runtime": null
+    },
+    "audit": {
+      "checkpoint_evaluations": [
+        {
+          "step": 10000.0,
+          "mean_return": 389.15,
+          "std_return": 188.25787500128646,
+          "episode_returns": [
+            386.0,
+            303.0,
+            743.0,
+            301.0,
+            433.0,
+            306.0,
+            407.0,
+            122.0,
+            396.0,
+            341.0,
+            199.0,
+            304.0,
+            685.0,
+            850.0,
+            509.0,
+            365.0,
+            122.0,
+            498.0,
+            323.0,
+            190.0
+          ]
+        },
+        {
+          "step": 20000.0,
+          "mean_return": 361.2,
+          "std_return": 133.57642007480214,
+          "episode_returns": [
+            221.0,
+            435.0,
+            237.0,
+            330.0,
+            233.0,
+            572.0,
+            482.0,
+            618.0,
+            396.0,
+            265.0,
+            256.0,
+            653.0,
+            220.0,
+            245.0,
+            393.0,
+            249.0,
+            342.0,
+            466.0,
+            269.0,
+            342.0
+          ]
+        },
+        {
+          "step": 30000.0,
+          "mean_return": 443.25,
+          "std_return": 145.90849015735856,
+          "episode_returns": [
+            255.0,
+            250.0,
+            433.0,
+            430.0,
+            535.0,
+            553.0,
+            423.0,
+            428.0,
+            441.0,
+            250.0,
+            520.0,
+            361.0,
+            458.0,
+            892.0,
+            278.0,
+            351.0,
+            494.0,
+            376.0,
+            515.0,
+            622.0
+          ]
+        },
+        {
+          "step": 40000.0,
+          "mean_return": 539.7,
+          "std_return": 227.95922881076783,
+          "episode_returns": [
+            692.0,
+            462.0,
+            258.0,
+            383.0,
+            408.0,
+            371.0,
+            773.0,
+            696.0,
+            305.0,
+            1000.0,
+            477.0,
+            313.0,
+            531.0,
+            415.0,
+            460.0,
+            869.0,
+            735.0,
+            986.0,
+            288.0,
+            372.0
+          ]
+        },
+        {
+          "step": 50000.0,
+          "mean_return": 494.65,
+          "std_return": 195.95312577246634,
+          "episode_returns": [
+            443.0,
+            634.0,
+            530.0,
+            331.0,
+            506.0,
+            655.0,
+            301.0,
+            769.0,
+            401.0,
+            439.0,
+            371.0,
+            711.0,
+            1000.0,
+            322.0,
+            296.0,
+            321.0,
+            284.0,
+            523.0,
+            755.0,
+            301.0
+          ]
+        },
+        {
+          "step": 60000.0,
+          "mean_return": 750.4,
+          "std_return": 236.0634236810099,
+          "episode_returns": [
+            942.0,
+            407.0,
+            747.0,
+            387.0,
+            995.0,
+            708.0,
+            667.0,
+            1000.0,
+            885.0,
+            470.0,
+            379.0,
+            1000.0,
+            563.0,
+            943.0,
+            1000.0,
+            1000.0,
+            394.0,
+            1000.0,
+            678.0,
+            843.0
+          ]
+        },
+        {
+          "step": 70000.0,
+          "mean_return": 569.15,
+          "std_return": 220.26490301452932,
+          "episode_returns": [
+            1000.0,
+            623.0,
+            398.0,
+            311.0,
+            475.0,
+            541.0,
+            517.0,
+            477.0,
+            516.0,
+            348.0,
+            1000.0,
+            459.0,
+            1000.0,
+            927.0,
+            541.0,
+            307.0,
+            515.0,
+            508.0,
+            490.0,
+            430.0
+          ]
+        },
+        {
+          "step": 80000.0,
+          "mean_return": 684.75,
+          "std_return": 254.01454190656094,
+          "episode_returns": [
+            876.0,
+            360.0,
+            760.0,
+            1000.0,
+            399.0,
+            1000.0,
+            1000.0,
+            568.0,
+            429.0,
+            792.0,
+            722.0,
+            384.0,
+            1000.0,
+            383.0,
+            514.0,
+            1000.0,
+            997.0,
+            713.0,
+            397.0,
+            401.0
+          ]
+        },
+        {
+          "step": 90000.0,
+          "mean_return": 602.0,
+          "std_return": 165.8891195949873,
+          "episode_returns": [
+            505.0,
+            933.0,
+            532.0,
+            435.0,
+            488.0,
+            1000.0,
+            741.0,
+            424.0,
+            656.0,
+            762.0,
+            705.0,
+            450.0,
+            453.0,
+            498.0,
+            542.0,
+            462.0,
+            624.0,
+            415.0,
+            713.0,
+            702.0
+          ]
+        },
+        {
+          "step": 100000.0,
+          "mean_return": 840.25,
+          "std_return": 229.76789919394744,
+          "episode_returns": [
+            827.0,
+            1000.0,
+            1000.0,
+            412.0,
+            527.0,
+            1000.0,
+            959.0,
+            947.0,
+            1000.0,
+            1000.0,
+            932.0,
+            1000.0,
+            893.0,
+            1000.0,
+            1000.0,
+            991.0,
+            404.0,
+            446.0,
+            1000.0,
+            467.0
+          ]
+        }
+      ],
+      "learning_curve": [
+        18.8,
+        31.2,
+        94.6,
+        230.5,
+        291.8,
+        288.2,
+        361.9,
+        278.9,
+        375.0,
+        357.9
+      ],
+      "information_raw_samples": {
+        "controller_outputs": [
+          [
+            -0.027044441550970078,
+            -0.0010721359867602587,
+            0.000706066086422652
+          ],
+          [
+            -0.027562206611037254,
+            -0.0010283583542332053,
+            0.0006365567096509039
+          ],
+          [
+            -0.027672208845615387,
+            -0.0010293024824932218,
+            0.0006015232647769153
+          ],
+          [
+            -0.027022577822208405,
+            -0.0009964659111574292,
+            0.0005956587847322226
+          ],
+          [
+            -0.03415951132774353,
+            -0.0012825729791074991,
+            0.0007811890682205558
+          ],
+          [
+            -0.03659152239561081,
+            -0.00122923799790442,
+            0.0008435228955931962
+          ],
+          [
+            -0.03896705433726311,
+            -0.001243608072400093,
+            0.00082478515105322
+          ],
+          [
+            -0.040119800716638565,
+            -0.0012842246796935797,
+            0.0007984029361978173
+          ],
+          [
+            -0.037429556250572205,
+            -0.001484353095293045,
+            0.0014673355035483837
+          ]
+        ],
+        "reward_deltas": [
+          12.399999999999999,
+          63.39999999999999,
+          135.9,
+          61.30000000000001,
+          -3.6000000000000227,
+          73.69999999999999,
+          -83.0,
+          96.10000000000002,
+          -17.100000000000023
+        ]
+      },
+      "information_metrics": {
+        "pair_count": 9,
+        "discrete_bins": 3,
+        "discrete_mi_bits": 1.584962500721156,
+        "knn_mi_k": 5,
+        "knn_mi_bits": -0.20000000000000062,
+        "spearman_rho": -0.11666666666666665,
+        "information_throughput_mbits_per_s": 5.463651059422389
+      },
+      "base_agent_execution": {
+        "actual_environment_steps": 100000,
+        "rollout_count": 10,
+        "ppo_train_call_count": 10,
+        "optimizer_step_count": 15700,
+        "rollout_collection_time": 141.27592669427395,
+        "ppo_update_time": 64.60431261360645,
+        "policy_parameter_norm_before_training": 11.661903381347656,
+        "policy_parameter_norm_after_training": 13.570342063903809,
+        "value_parameter_norm_before_training": 11.661903381347656,
+        "value_parameter_norm_after_training": 21.05136489868164
+      }
+    }
+  },
+  "dynamo_counters": {}
+}
